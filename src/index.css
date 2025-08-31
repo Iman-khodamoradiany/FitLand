@@ -1,3 +1,13 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+@font-face {
+    font-family: IranSanse;
+    src: url(../public/Font/Vazirmatn-Medium.ttf);
+}
+
+*{
+    font-family: IranSanse;
+}
+
