@@ -1,17 +1,14 @@
-import { useState } from 'react'
-import reactLogo from './assets/react.svg'
-import viteLogo from '/vite.svg'
-import './App.css'
-import { Route, Routes } from 'react-router-dom'
+
+import { Route, Routes } from 'react-router'
 import Layout from './components/Layout/Latyout'
+import HomePage from './components/ui/pages/HomePage/Homepage'
 
 function App() {
-  const [count, setCount] = useState(0)
 
   return (
     <Layout>
       <Routes>
-
+        <Route  path="/" element={<HomePage/>} />
       </Routes>
     </Layout>
   )
