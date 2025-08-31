@@ -2,6 +2,7 @@
 @tailwind components;
 @tailwind utilities;
 
+
 .background {
     background-image: url("../public/Homepage/background.png");
     object-fit: cover;
@@ -10,3 +11,14 @@
   
 
 }
+
+@font-face {
+    font-family: IranSanse;
+    src: url(../public/Font/Vazirmatn-Medium.ttf);
+}
+
+*{
+    font-family: IranSanse;
+}
+
+

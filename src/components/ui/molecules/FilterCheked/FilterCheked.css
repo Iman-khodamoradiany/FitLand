@@ -1,0 +1,25 @@
+.cheked>button {
+    width: 55px;
+    height: 30px;
+    border-radius: 300px;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: background-color 0.4s ease;
+}
+
+.cheked>button::after {
+    content: "";
+    width: 20px;
+    height: 20px;
+    background-color: #FFFFFF;
+    position: absolute;
+    border-radius: 50%;
+    left: 5px;
+    transition: all 0.4s ease;
+}
+
+.cheked > button.active::after {
+    left: 30px;
+}
