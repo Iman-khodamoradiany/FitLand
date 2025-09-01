@@ -1,5 +1,3 @@
-import { Route, Routes } from 'react-router-dom'
-import Layout from './components/Layout/Latyout'
 import ProductsPage from './components/ui/pages/ProductsPage/ProductsPage'
 import SetApiToLocal from './services/LocalProductsList'
 import { useEffect } from 'react'
@@ -7,7 +5,6 @@ import { useEffect } from 'react'
 import HomePage from './components/ui/pages/HomePage/Homepage'
 import { Route, Routes } from 'react-router-dom'
 import Layout from './components/Layout/Latyout'
-import ProductsPage from './components/ui/pages/ProductsPage/ProductsPage'
 
 
 function App() {
