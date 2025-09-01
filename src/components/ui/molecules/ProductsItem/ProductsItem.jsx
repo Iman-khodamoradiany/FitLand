@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import useRatingStar from "../../../../hook/useRatingStar/useRatingStar";
 import Icon from "../../atoms/Icon/Icon";
 import Img from "../../atoms/Img/Img";
@@ -6,12 +7,11 @@ import P from "../../atoms/Text/P";
 import RatingStar from "../RatingStar/RatingStar";
 
 function ProductsItem({ items = [] }) {
-    const colors = ['red', 'blue', 'black']
-    const [PointProducts, setPointProducts] = useRatingStar(3)
+    console.log(items)
     return (
-        <div className="grid grid-cols-[1fr_1fr_1fr] mt-3 gap-5" dir="rtl">
+        <div className="grid grid-cols-[1fr_1fr_1fr] mt-3 my-7 gap-5 w-full" dir="rtl">
             {items.map((item) => (
-                <div className="flex justify-start items-start flex-col text-right bg-[#F9F9F9] rounded-[15px_15px_0_0] overflow-hidden">
+                <Link className="flex justify-start items-start flex-col text-right bg-[#F9F9F9] rounded-[15px_15px_0_0] overflow-hidden">
                     <div className={`w-full h-[250px] bg-no-repeat bg-cover bg-center`} 
                     style={{ backgroundImage: `url(${item.img[0]})` }}>
 
@@ -30,7 +30,7 @@ function ProductsItem({ items = [] }) {
                             <P className={"w-[170px]"}>{item.Description}</P>
                         </div>
                         <div>
-                            <P><PersianNumber Number={item.Price} />تومان</P>
+                            <P><PersianNumber Number={item.Price} /> تومان</P>
                         </div>
                         <div className="flex justify-center items-center colors">
                             {item.Colors.map((item) => (
@@ -38,7 +38,7 @@ function ProductsItem({ items = [] }) {
                             ))}
                         </div>
                     </div>
-                </div>
+                </Link>
             ))}
         </div>
     )
