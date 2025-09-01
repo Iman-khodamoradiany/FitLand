@@ -3,7 +3,6 @@ import Button from "../../atoms/Button/Button";
 import P from "../../atoms/Text/P";
 import './Sorting.css'
 import PersianNumber from "../../atoms/PersianNumber/PersianNumber";
-
 function SortingBar() {
     const [active, setActive] = useState();
     const Filters = ['ارزان ترین', 'گران ترین', 'پرفروش ترین', 'جدیدترین', 'پربازدیدترین']

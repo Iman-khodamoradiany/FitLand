@@ -3,6 +3,7 @@ import Icon from "../../atoms/Icon/Icon";
 import P from "../../atoms/Text/P";
 import InputPrice from "../InputPrice/InputPrice";
 import RangePrice from "../RangePrice/RangePrice";
+import SuperSimple from "../RangePrice/RangePrice";
 
 function FilterPrice() {
     return (
