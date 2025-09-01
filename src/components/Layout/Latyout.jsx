@@ -1,8 +1,12 @@
+import Header from "../ui/organisms/Header/Header"
+
 function Layout({children}){
     return(
         <div>
-            <header></header>
-            <main></main>
+          <div>
+            <Header/>
+          </div>
+            <main>{children}</main>
             <footer></footer>
         </div>
     )

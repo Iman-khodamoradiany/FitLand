@@ -2,7 +2,7 @@ import { Link } from "react-router-dom";
 
 function Navbar({ list , type = false  , ...props}) {
     return (
-        <ul>
+        <ul {...props}>
             {type ? 
             list.map((item) => (
                 <li>
