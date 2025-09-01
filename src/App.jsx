@@ -1,16 +1,23 @@
-import { useState } from 'react'
-import { Route, Routes  } from 'react-router-dom'
+
+import HomePage from './components/ui/pages/HomePage/Homepage'
+import { Route, Routes } from 'react-router-dom'
 import Layout from './components/Layout/Latyout'
 import ProductsPage from './components/ui/pages/ProductsPage/ProductsPage'
+
 
 function App() {
 
   return (
-    // <Layout>
+    <Layout>
+
       <Routes>
-        <Route path='/' element={<ProductsPage />} />
+
+        <Route path="/" element={<HomePage />} />
+        <Route path='/productpage' element={<ProductsPage />} />
+
       </Routes>
-    // </Layout>
+
+    </Layout>
   )
 }
 
