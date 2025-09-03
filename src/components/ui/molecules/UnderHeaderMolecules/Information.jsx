@@ -7,7 +7,11 @@
 import Button from "../../atoms/Button/Button"
 import Icon from "../../atoms/Icon/Icon"
 import P from "../../atoms/Text/P"
+import Navbar from "../Navbar"
 function Information() {
+    const list = [
+        { link: "/productpage", titel: "  مشاهده  محصولات  " },
+    ]
     return (
         <div
             className=" w-[100%]  flex justify-end">
@@ -30,13 +34,14 @@ function Information() {
                 <div dir="rtl" className="w-[100%]  text-[1.1vw] flex justify-end items-end text-[#606060]">
                     <P>بزرگترین حراج فصل فیت لند همین حالا شرع کن و محصولات با یه تخفیف شگفت انگیز بخر!</P>
                 </div>
-
                 <div className="w-[50%] rounded-sm  flex justify-end items-end   pt-4  ">
-                    <Button
+                    <Navbar
+                        list={list} 
+                        type={true}
                         className=" rounded-[10px] flex justify-center items-center gap-2 p-4  w-[100%] text-[#FFFFFF] bg-[#032340]">
-                        مشاهده  محصولات
-                        <Icon Icons={"flash"} />
-                    </Button>
+
+                    <Icon Icons={"flash1"} />
+                    </Navbar>
                 </div>
             </div>
         </div >

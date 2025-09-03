@@ -13,11 +13,11 @@ import Navbar from "../Navbar"
 
 function HeaderChild() {
   const list =[
-    { link:"/", titel:"شیکر و جاگ"},
-    { link:"/", titel:"لوازم ورزشی"},
-    { link:"/", titel:"بچگانه"},
-    { link:"/", titel:"زنانه"},
-    { link:"/", titel:"مردانه"},
+    { link:"/productpage", titel:"شیکر و جاگ"},
+    { link:"/productpage", titel:"لوازم ورزشی"},
+    { link:"/productpage", titel:"بچگانه"},
+    { link:"/productpage", titel:"زنانه"},
+    { link:"/productpage", titel:"مردانه"},
   ]
   return (
     <>

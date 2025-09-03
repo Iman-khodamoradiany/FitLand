@@ -8,17 +8,54 @@
     object-fit: cover;
     background-repeat: no-repeat;
     height: 15vh;
-  
 
 }
+
+.ImageBackground {
+    background-image: url("../public/Homepage/Pink.jpg");
+    object-fit: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    height: 80vh;
+}
+
+.ImageBackground2 {
+    background-image: url("../public/Homepage/Bike.png");
+    object-fit: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    height: 85vh;
+    width: 100%;
+}
+
+.subtract {
+    background-image: url("../public//Homepage//Subtract.png");
+    object-fit: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    width: 100%;
+    height: 80vh;
+}
+
+.ImageBackground3 {
+    background-image: url("../public/Homepage/grandpa.png");
+    object-fit: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    height: 85vh;
+    width: 100%;
+}
+
+
 
 @font-face {
     font-family: IranSanse;
     src: url(../public/Font/Vazirmatn-Medium.ttf);
 }
 
-*{
+* {
     font-family: IranSanse;
 }
-
-
