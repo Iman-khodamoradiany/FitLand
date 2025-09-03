@@ -5,12 +5,18 @@ import { useDispatch } from 'react-redux'
 import HomePage from './components/ui/pages/HomePage/Homepage'
 import { Route, Routes } from 'react-router-dom'
 import Layout from './components/Layout/Latyout'
+
 import ProductDetailsPage from './components/ui/pages/ProductDetails/ProductDetailsPage'
+
+import { useDispatch } from 'react-redux'
 import { fetchProducts } from './core/features/FilterProducts'
 
 
 function App() {
-    const dispatch = useDispatch();
+  const dispatch = useDispatch();
+  useEffect(() => {
+    dispatch(fetchProducts())
+  }, [])
 
   useEffect(() => {
     dispatch(fetchProducts())

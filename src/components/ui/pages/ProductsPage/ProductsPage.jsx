@@ -10,12 +10,7 @@ import FilterList from "../../organisms/FilterLIst/FilterList"
 function ProductsPage() {
     const [currentItem, setCurrentItem] = useState();
     const data = useSelector(state => state.Products);
-    console.log(data.Loding)
-    const dispatch = useDispatch();
-    useEffect(() => {
-        dispatch(fetchProducts())
-
-    }, [])
+    console.log(data)
     return (
         <div>
             <Breadcrumb />
