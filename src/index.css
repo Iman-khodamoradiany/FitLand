@@ -4,7 +4,7 @@
 
 
 .background {
-    background-image: url("../public/Homepage/background.png");
+    background-image: url("./Homepage/background.png");
     object-fit: cover;
     background-repeat: no-repeat;
     height: 15vh;
