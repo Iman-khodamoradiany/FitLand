@@ -1,7 +1,7 @@
 import ProductsPage from './components/ui/pages/ProductsPage/ProductsPage'
 import SetApiToLocal from './services/LocalProductsList'
 import { useEffect } from 'react'
-import { useDispatch } from 'react-redux'
+
 import HomePage from './components/ui/pages/HomePage/Homepage'
 import { Route, Routes } from 'react-router-dom'
 import Layout from './components/Layout/Latyout'
@@ -18,11 +18,7 @@ function App() {
     dispatch(fetchProducts())
   }, [])
 
-  useEffect(() => {
-    dispatch(fetchProducts())
-  }, [
 
-  ])
   return (
     <Layout>
       <Routes>
