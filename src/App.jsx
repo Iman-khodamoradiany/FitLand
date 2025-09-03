@@ -5,9 +5,15 @@ import { useEffect } from 'react'
 import HomePage from './components/ui/pages/HomePage/Homepage'
 import { Route, Routes } from 'react-router-dom'
 import Layout from './components/Layout/Latyout'
+import { useDispatch } from 'react-redux'
+import { fetchProducts } from './core/features/FilterProducts'
 
 
 function App() {
+  const dispatch = useDispatch();
+  useEffect(() => {
+    dispatch(fetchProducts())
+  },[])
 
   return (
     <Layout>
