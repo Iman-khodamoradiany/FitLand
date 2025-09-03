@@ -2,6 +2,8 @@ const AllProducts =
 [
     {
         "id": 1,
+        "ViP": true,
+        "Offer" : 25,
         "title": "دوچرخه کوهستانی",
         "star": 3,
         "Description": "دوچرخه کوهستانی مناسیب برای کوهستان",
@@ -11,6 +13,7 @@ const AllProducts =
     },
     {
         "id": 2,
+        "ViP": false,
         "title": "دوچرخه",
         "star": 4,
         "Description": "دوچره بچگانه",
@@ -20,6 +23,7 @@ const AllProducts =
     },
     {
         "id": 3,
+        "ViP": false,
         "title": "دوچرخه حرفه ای",
         "star": 5,
         "Description": "دوچرخه ای حرفه ای برای مسابقات",
@@ -29,6 +33,8 @@ const AllProducts =
     },
     {
         "id": 4,
+        "ViP": false,
+        "Offer" : 45,
         "title": "دوچرخه عادی",
         "star": 3,
         "Description": "دچرخه عادی مناسب برای دوچرخه سواری روزمره",
@@ -38,6 +44,7 @@ const AllProducts =
     },
     {
         "id": 5,
+        "ViP": false,
         "title": "پالتو مردانه جک و اند جونز ",
         "star": 4,
         "Description": "از سایز M تا 3XL",
@@ -48,6 +55,8 @@ const AllProducts =
     },
     {
         "id": 6,
+        "ViP": true,
+        "Offer" : 70,
         "title": "کراپ زنانه",
         "star": 4,
         "Description": "کراپ زنانه مخصوص ورزش کردن",
@@ -57,6 +66,8 @@ const AllProducts =
     },
     {
         "id": 7,
+        "ViP": false,
+        "Offer" : 25,
         "title": "دمبل",
         "star": 2,
         "Description": "دمبل ورزشی خانگی",
@@ -66,6 +77,7 @@ const AllProducts =
     },
     {
         "id": 8,
+        "ViP": false,
         "title": "دمبل حرفه ای",
         "star": 4,
         "Description": "دمبل حرفه ای مناسب برای سالن",
@@ -75,6 +87,7 @@ const AllProducts =
     },
     {
         "id": 9,
+        "ViP": false,
         "title": "مچ بند",
         "star": 5,
         "Description": "مچ بندی اصلی برای محافظت از مچ دستان",
@@ -84,6 +97,8 @@ const AllProducts =
     },
     {
         "id": 10,
+        "ViP": true,
+        "Offer" : 40,
         "title": "هودی زنانه",
         "star": 3,
         "Description": "هودی زنانه مخصوص زمستان",
@@ -93,6 +108,8 @@ const AllProducts =
     },
     {
         "id": 11,
+        "ViP": false,
+        "Offer" : 25,
         "title": "تیشرت زنانه NCY",
         "star": 4,
         "Description": "از سایز M تا 3XL",
@@ -103,6 +120,8 @@ const AllProducts =
     },
     {
         "id": 12,
+        "ViP": false,
+        "Offer" : 5,
         "title": "شیکر",
         "star": 2,
         "Description": "شیکر ورزشی ",
@@ -112,6 +131,7 @@ const AllProducts =
     },
     {
         "id": 13,
+        "ViP": false,
         "title": "تی‌شرت ورزشی مردانه",
         "star": 4,
         "Description": "تی‌شرت سبک و راحت برای ورزش",
@@ -122,6 +142,7 @@ const AllProducts =
     },
     {
         "id": 14,
+        "ViP": false,
         "title": "کفش اسپرت مردانه",
         "star": 5,
         "Description": "کفش راحت و مقاوم برای ورزش و پیاده‌روی",
@@ -132,6 +153,7 @@ const AllProducts =
     },
     {
         "id": 15,
+        "ViP": false,
         "title": "کفش اسپرت مردانه",
         "star": 4,
         "Description": "کفش مخصوص دویدن و ورزش",
@@ -142,6 +164,7 @@ const AllProducts =
     },
     {
         "id": 16,
+        "ViP": true,
         "title": "کفش اسپرت مردانه",
         "star": 3,
         "Description": "کفش سبک و مناسب تمرینات ورزشی",
@@ -152,6 +175,8 @@ const AllProducts =
     },
     {
         "id": 17,
+        "ViP": false,
+        "Offer" : 40,
         "title": "کفش اسپرت مردانه",
         "star": 5,
         "Description": "کفش مقاوم برای ورزش و پیاده‌روی",
@@ -162,6 +187,8 @@ const AllProducts =
     },
     {
         "id": 18,
+        "ViP": false,
+        "Offer" : 30,
         "title": "کفش اسپرت مردانه",
         "star": 4,
         "Description": "کفش راحت برای استفاده روزانه و ورزش",
@@ -172,6 +199,8 @@ const AllProducts =
     },
     {
         "id": 19,
+        "ViP": false,
+        "Offer" : 10,
         "title": "کفش اسپرت مردانه",
         "star": 3,
         "Description": "کفش سبک و زیبا برای تمرینات روزانه",
@@ -182,6 +211,7 @@ const AllProducts =
     },
     {
         "id": 20,
+        "ViP": false,
         "title": "کفش اسپرت مردانه",
         "star": 4,
         "Description": "کفش اسپرت مقاوم برای ورزش",
@@ -191,7 +221,8 @@ const AllProducts =
         "img": ["https://i.postimg.cc/gJ3QPmRK/Shose7.png"]
     },
     {
-        "id": 21,
+        "Offer" : 50,
+        "ViP": false,
         "title": "ست ورزشی مردانه",
         "star": 5,
         "Description": "ست تی‌شرت و شلوارک برای ورزش",
@@ -202,6 +233,7 @@ const AllProducts =
     },
     {
         "id": 22,
+        "Offer" : 25,
         "title": "ست ورزشی مردانه",
         "star": 4,
         "Description": "ست ورزشی راحت برای تمرینات روزانه",
@@ -212,6 +244,8 @@ const AllProducts =
     },
     {
         "id": 23,
+        "ViP": true,
+        "Offer" : 10,
         "title": "ست ورزشی مردانه",
         "star": 4,
         "Description": "ست اسپرت شامل تی‌شرت و شلوارک",
@@ -222,6 +256,7 @@ const AllProducts =
     },
     {
         "id": 24,
+        "ViP": false,
         "title": "تی‌شرت ورزشی مردانه",
         "star": 3,
         "Description": "تی‌شرت خنک و راحت برای ورزش",
@@ -232,6 +267,8 @@ const AllProducts =
     },
     {
         "id": 25,
+        "ViP": false,
+        "Offer" : 45,
         "title": "تی‌شرت ورزشی مردانه",
         "star": 4,
         "Description": "تی‌شرت سبک و مناسب تمرینات ورزشی",
@@ -242,6 +279,8 @@ const AllProducts =
     },
     {
         "id": 26,
+        "ViP": false,
+        "Offer" : 10,
         "title": "تی‌شرت مردانه اسپرت",
         "star": 5,
         "Description": "تی‌شرت راحت و با کیفیت",
@@ -252,6 +291,8 @@ const AllProducts =
     },
     {
         "id": 27,
+        "ViP": true,
+        "Offer" : 25,
         "title": "ست ورزشی مردانه",
         "star": 4,
         "Description": "ست کامل تی‌شرت و شلوارک ورزشی",
@@ -262,6 +303,7 @@ const AllProducts =
     },
     {
         "id": 28,
+        "ViP": false,
         "title": "تی‌شرت مردانه",
         "star": 3,
         "Description": "تی‌شرت راحت و سبک",
@@ -272,6 +314,8 @@ const AllProducts =
     },
     {
         "id": 29,
+        "ViP": false,
+        "Offer" : 25,
         "title": "تی‌شرت مردانه",
         "star": 4,
         "Description": "تی‌شرت اسپرت و راحت برای ورزش",
@@ -282,6 +326,7 @@ const AllProducts =
     },
     {
         "id": 30,
+        "ViP": false,
         "title": "تی‌شرت زنانه",
         "star": 3,
         "Description": "تی‌شرت سبک و راحت زنانه",
@@ -292,6 +337,7 @@ const AllProducts =
     },
     {
         "id": 31,
+        "ViP": false,
         "title": "تی‌شرت زنانه",
         "star": 4,
         "Description": "تی‌شرت زنانه مخصوص ورزش",
@@ -302,6 +348,8 @@ const AllProducts =
     },
     {
         "id": 32,
+        "ViP": true,
+        "Offer" : 15,
         "title": "تی‌شرت زنانه",
         "star": 5,
         "Description": "تی‌شرت با کیفیت و سبک",
@@ -312,6 +360,7 @@ const AllProducts =
     },
     {
         "id": 33,
+        "ViP": false,
         "title": "تی‌شرت زنانه",
         "star": 3,
         "Description": "تی‌شرت زنانه مناسب استفاده روزانه",
@@ -322,6 +371,8 @@ const AllProducts =
     },
     {
         "id": 34,
+        "ViP": false,
+        "Offer" : 40,
         "title": "تی‌شرت زنانه",
         "star": 4,
         "Description": "تی‌شرت زنانه اسپرت و راحت",
@@ -332,6 +383,8 @@ const AllProducts =
     },
     {
         "id": 35,
+        "ViP": true,
+        "Offer" : 30,
         "title": "تی‌شرت زنانه",
         "star": 5,
         "Description": "تی‌شرت سبک و با کیفیت",
@@ -342,6 +395,8 @@ const AllProducts =
     },
     {
         "id": 36,
+        "ViP": false,
+        "Offer" : 25,
         "title": "تی‌شرت زنانه",
         "star": 3,
         "Description": "تی‌شرت زنانه راحت و زیبا",
@@ -352,6 +407,7 @@ const AllProducts =
     },
     {
         "id": 37,
+        "ViP": false,
         "title": "تی‌شرت زنانه",
         "star": 4,
         "Description": "تی‌شرت زنانه مخصوص ورزش و تمرین",
@@ -362,6 +418,8 @@ const AllProducts =
     },
     {
         "id": 38,
+        "ViP": false,
+        "Offer" : 5,
         "title": "تی‌شرت زنانه",
         "star": 5,
         "Description": "تی‌شرت زنانه با کیفیت عالی",
@@ -372,6 +430,8 @@ const AllProducts =
     },
     {
         "id": 39,
+        "ViP": false,
+        "Offer" : 10,
         "title": "تی‌شرت مردانه",
         "star": 4,
         "Description": "تی‌شرت اسپرت و راحت برای آقایان",
