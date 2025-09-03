@@ -1,0 +1,6 @@
+.colors{
+    position: relative;
+}
+.colors > div:nth-child(2) , .colors > div:last-child{
+    position: absolute;
+}
