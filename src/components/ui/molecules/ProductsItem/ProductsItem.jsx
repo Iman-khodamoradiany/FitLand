@@ -8,11 +8,12 @@ import RatingStar from "../RatingStar/RatingStar";
 
 function ProductsItem({ items = [] }) {
     console.log(items)
+    
     return (
         <div className="grid grid-cols-[1fr_1fr_1fr] mt-3 my-7 gap-5 w-full" dir="rtl">
             {items.map((item) => (
-                <Link className="flex justify-start items-start flex-col text-right bg-[#F9F9F9] rounded-[15px_15px_0_0] overflow-hidden">
-                    <div className={`w-full h-[250px] bg-no-repeat bg-cover bg-center`} 
+                <Link to={`/ProductDetails/${item.id}`}  className="flex justify-start items-start flex-col text-right bg-[#F9F9F9] rounded-[15px_15px_0_0] overflow-hidden">
+                    <div className={`w-full h-[250px] bg-no-repeat  bg-cover  bg-center`} 
                     style={{ backgroundImage: `url(${item.img[0]})` }}>
 
                     </div>

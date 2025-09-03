@@ -22,6 +22,7 @@ const ProductsSlice = createSlice({
     extraReducers: (builder) => {
         builder.addCase(fetchProducts.pending, (state) => {
             state.Loding = true;
+
         }),
             builder.addCase(fetchProducts.fulfilled, (state, action) => {
                 state.Loding = false;
@@ -33,6 +34,8 @@ const ProductsSlice = createSlice({
                 state.Loding = false
                 state.Products = []
                 state.error = action.payload.message;
+                
+                
             })
 
     }
