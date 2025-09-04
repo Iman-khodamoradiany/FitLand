@@ -1,3 +1,4 @@
+import Footer from "../ui/organisms/Footer/Footer"
 import Header from "../ui/organisms/Header/Header"
 
 function Layout({children}){
@@ -7,7 +8,7 @@ function Layout({children}){
             <Header/>
           </div>
             <main>{children}</main>
-            <footer></footer>
+            <Footer />
         </div>
     )
 }
