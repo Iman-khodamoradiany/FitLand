@@ -21,7 +21,6 @@ export default function SliderChild({ items = [], Show = 3 }) {
           prevEl: prevClass.current,
           nextEl: nextClass.current,
         }}
-        
         className="flex justify-center items-center w-[85%] py-10"
       >
         {items.map((item, index) => (
