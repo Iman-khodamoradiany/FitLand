@@ -2,10 +2,23 @@ import { AnimatePresence, motion } from "framer-motion";
 import Button from "../../atoms/Button/Button";
 import Icon from "../../atoms/Icon/Icon";
 import P from "../../atoms/Text/P";
-import { useState } from "react";
+import { useContext, useEffect, useState } from "react";
 import { SizeList } from "../../../../core/array/SizeList";
+import { DeleteFilterContext } from "../../organisms/FilterLIst/FilterList";
 function FilterSize() {
     const [isOpen, setIsOpen] = useState(false)
+    const [Active, setActive] = useState();
+    const {DeleteFilter, setDeleteFilter} = useContext(DeleteFilterContext)
+
+    useEffect(() => {
+        DeleteFilter === false ? setActive('') : ''
+    } , [DeleteFilter])
+
+    const HandelButton = (index) => {
+        setActive(index)
+        setDeleteFilter(true)
+    }
+
     return (
         <div className="w-full">
             <Button onClick={() => setIsOpen(!isOpen)} className={'flex justify-between items-center w-full'}>
@@ -28,8 +41,9 @@ function FilterSize() {
                         transition={{ duration: 0.5 }}
                         className="grid grid-cols-3 gap-5 mt-3"
                         dir="rtl">
-                        {SizeList.map((item) => (
-                            <Button className={'bg-[#EDEDED] flex justify-center items-center rounded-md h-[25px] font-normal'}>{item}</Button>
+                        {SizeList.map((item , index) => (
+                            <Button onClick={() => HandelButton(index)}
+                             className={`bg-[#EDEDED] flex justify-center items-center ${Active === index ? 'bg-white border duration-500' : ''} rounded-md h-[25px] font-normal`}>{item}</Button>
                         ))}
                     </motion.div>
                 }

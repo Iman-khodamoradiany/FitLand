@@ -6,11 +6,7 @@ import ProductDetailsO from "../../organisms/ProductDetailsO/ProductDetailsO";
 function ProductDetailsPage() {
     const { id } = useParams();
     const Data = useSelector(state => state.Products.Products)
-    
-    // console.log(Data);
-
     const FindHome = Data.find((item) => item.id == id);
-    console.log(FindHome);
     
     return (
         <>

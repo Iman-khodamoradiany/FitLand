@@ -1,10 +1,25 @@
-import { useState } from "react";
-import * as React from "react";
+import { useState, useEffect, useContext } from "react";
 import { Range, getTrackBackground } from "react-range";
 import "./RangePrice.css";
 
-function RangePrice({ min = 0, max = 5000000 }) {
-    const [value, setValue] = useState([min, max]);
+function RangePrice({ min = 0, max = 500000, PriceValue1 }) {
+
+
+    const { minPriceValue, setMinPriceValue, maxPriceValue, setMaxPriceValue } = PriceValue1;
+    const [value, setValue] = useState([minPriceValue, maxPriceValue]);
+
+    useEffect(() => {
+        setValue([minPriceValue, maxPriceValue]);
+        console.log(minPriceValue)
+        
+    }, [minPriceValue, maxPriceValue ]);
+
+
+    const handleChange = (values) => {
+        setValue(values);
+        setMinPriceValue(values[0]);
+        setMaxPriceValue(values[1]);
+    };
 
     return (
         <div className="w-[85%] mx-auto mt-7">
@@ -13,7 +28,7 @@ function RangePrice({ min = 0, max = 5000000 }) {
                 min={min}
                 max={max}
                 values={value}
-                onChange={(values) => setValue(values)}
+                onChange={handleChange}
                 renderTrack={({ props, children }) => (
                     <div
                         {...props}
