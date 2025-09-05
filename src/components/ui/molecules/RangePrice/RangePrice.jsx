@@ -9,9 +9,7 @@ function RangePrice({ min = 0, max = 500000, PriceValue1 }) {
     const [value, setValue] = useState([minPriceValue, maxPriceValue]);
 
     useEffect(() => {
-        setValue([minPriceValue, maxPriceValue]);
-        console.log(minPriceValue)
-        
+        setValue([minPriceValue, maxPriceValue]);        
     }, [minPriceValue, maxPriceValue ]);
 
 

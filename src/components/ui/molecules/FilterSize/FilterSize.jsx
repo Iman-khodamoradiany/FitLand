@@ -5,18 +5,22 @@ import P from "../../atoms/Text/P";
 import { useContext, useEffect, useState } from "react";
 import { SizeList } from "../../../../core/array/SizeList";
 import { DeleteFilterContext } from "../../organisms/FilterLIst/FilterList";
+import { useDispatch } from "react-redux";
+import { ProductFilterSize } from "../../../../core/features/FilterProducts";
 function FilterSize() {
     const [isOpen, setIsOpen] = useState(false)
     const [Active, setActive] = useState();
     const {DeleteFilter, setDeleteFilter} = useContext(DeleteFilterContext)
+    const dispatch = useDispatch();
 
     useEffect(() => {
         DeleteFilter === false ? setActive('') : ''
     } , [DeleteFilter])
 
-    const HandelButton = (index) => {
+    const HandelButton = (index , item) => {
         setActive(index)
         setDeleteFilter(true)
+        dispatch(ProductFilterSize(item))
     }
 
     return (
@@ -42,7 +46,7 @@ function FilterSize() {
                         className="grid grid-cols-3 gap-5 mt-3"
                         dir="rtl">
                         {SizeList.map((item , index) => (
-                            <Button onClick={() => HandelButton(index)}
+                            <Button onClick={() => HandelButton(index , item)}
                              className={`bg-[#EDEDED] flex justify-center items-center ${Active === index ? 'bg-white border duration-500' : ''} rounded-md h-[25px] font-normal`}>{item}</Button>
                         ))}
                     </motion.div>

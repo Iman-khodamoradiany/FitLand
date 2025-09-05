@@ -5,20 +5,23 @@ import { ColorList } from "../../../../core/array/ColorLIst"
 import { AnimatePresence, motion } from "framer-motion";
 import { useContext, useEffect, useState } from "react";
 import { DeleteFilterContext } from "../../organisms/FilterLIst/FilterList";
+import { useDispatch } from "react-redux";
+import { ProductsFilterColor } from "../../../../core/features/FilterProducts";
 
 function FilterColor() {
     const [isOpen, setIsOpen] = useState(false);
     const [Active , setActive] = useState()
     const {DeleteFilter, setDeleteFilter} = useContext(DeleteFilterContext);
-
+    const dispatch = useDispatch();
     useEffect(() => {
         DeleteFilter == false ?
         setActive('') : ''
     } , [DeleteFilter])
 
-    const HandelButton = (index) => {
+    const HandelButton = (index , item) => {
         setActive(index)
         setDeleteFilter(true)
+        dispatch(ProductsFilterColor(item))
     }
     return (
         <div className="w-full relative">
@@ -50,7 +53,7 @@ function FilterColor() {
                     >
                         {ColorList.map((item, index) => (
                             <Button
-                            onClick={() => HandelButton(index)}
+                            onClick={() => HandelButton(index , item)}
                                 key={index}
                                 className={`${Active === index ? 'border-[black] border-[2px]' : ''} w-[25px] h-[25px] rounded-full cursor-pointe`}
                                 style={{ backgroundColor: item }}

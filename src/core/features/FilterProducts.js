@@ -19,6 +19,32 @@ const fetchProducts = createAsyncThunk(
 const ProductsSlice = createSlice({
     name: "Products",
     initialState,
+    reducers: {
+        ProductsOffer: (state, action) => {
+            state.Products = state.Products.filter(item => item.Offer !== undefined)
+        },
+        ProductsFilterPriceMin: (state, action) => {
+            const AllProducts = JSON.parse(localStorage.getItem('Products'))
+            state.Products = AllProducts.filter(item => item.Price > action.payload)
+        },
+        ProductsFiltlerPriceMax: (state, action) => {
+            const AllProducts = JSON.parse(localStorage.getItem('Products'))
+            state.Products = AllProducts.filter(item => item.Price < action.payload)
+        },
+        ProductsFilterColor: (state, action) => {
+            const AllProducts = JSON.parse(localStorage.getItem('Products'))
+            state.Products = AllProducts.filter(item => item.Colors.includes(action.payload))
+        },
+        ProductFilterSize: (state, action) => {
+            const AllProduct = JSON.parse(localStorage.getItem('Products'));
+            const findProduct = AllProduct.filter(item => item.sizestring)
+            console.log(findProduct)
+            state.Products = findProduct.filter(item => item.sizestring.includes(action.payload))
+        },
+        RemoveFilter: (state, action) => {
+            state.Products = JSON.parse(localStorage.getItem('Products'))
+        }
+    },
     extraReducers: (builder) => {
         builder.addCase(fetchProducts.pending, (state) => {
             state.Loding = true;
@@ -34,12 +60,13 @@ const ProductsSlice = createSlice({
                 state.Loding = false
                 state.Products = []
                 state.error = action.payload.message;
-                
-                
+
+
             })
 
     }
 })
 
 export default ProductsSlice.reducer
+export const { ProductsOffer, RemoveFilter, ProductsFilterPriceMin, ProductsFiltlerPriceMax, ProductsFilterColor, ProductFilterSize } = ProductsSlice.actions
 export { fetchProducts }

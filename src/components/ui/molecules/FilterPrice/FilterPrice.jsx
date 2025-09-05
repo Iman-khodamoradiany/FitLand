@@ -7,23 +7,28 @@ import RangePrice from "../RangePrice/RangePrice";
 import SuperSimple from "../RangePrice/RangePrice";
 import { AnimatePresence, motion } from "framer-motion";
 import { DeleteFilterContext } from "../../organisms/FilterLIst/FilterList";
+import { useDispatch } from "react-redux";
+import { ProductsFilterPriceMin, ProductsFiltlerPriceMax } from "../../../../core/features/FilterProducts";
 
 
 function FilterPrice() {
-    const { DeleteFilter, setDeleteFilter } = useContext(DeleteFilterContext)
+    const { DeleteFilter, setDeleteFilter } = useContext(DeleteFilterContext);
+
 
     const [isOpen, setIsOpen] = useState(false)
     const [minPriceValue, setMinPriceValue] = useState(0);
     const [maxPriceValue, setMaxPriceValue] = useState(500000)
+    const dispatch = useDispatch();
 
     useEffect(() => {
         setDeleteFilter(true)
+        dispatch(ProductsFilterPriceMin(minPriceValue))
+        dispatch(ProductsFiltlerPriceMax(maxPriceValue))
     }, [minPriceValue, maxPriceValue])
 
     useEffect(() => {
         setMinPriceValue(0)
         setMaxPriceValue(500000)
-        console.log(minPriceValue)
     }, [DeleteFilter])
     return (
         <div className="w-full">
