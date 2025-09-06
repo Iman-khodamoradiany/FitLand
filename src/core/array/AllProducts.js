@@ -2,6 +2,7 @@ const AllProducts =
     [
         {
             "id": 1,
+            "View" : 1000,
             "ViP": true,
             "Offer": 25,
             "title": "دوچرخه کوهستانی",
@@ -13,6 +14,7 @@ const AllProducts =
         },
         {
             "id": 2,
+            "View" : 230,
             "ViP": false,
             "title": "دوچرخه",
             "star": 4,
@@ -23,6 +25,7 @@ const AllProducts =
         },
         {
             "id": 3,
+            "View" : 240,
             "ViP": false,
             "title": "دوچرخه حرفه ای",
             "star": 5,
@@ -33,6 +36,7 @@ const AllProducts =
         },
         {
             "id": 4,
+            "View" : 30,
             "ViP": false,
             "Offer": 45,
             "title": "دوچرخه عادی",
@@ -44,6 +48,7 @@ const AllProducts =
         },
         {
             "id": 5,
+            "View" : 120,
             "ViP": false,
             "title": "پالتو مردانه جک و اند جونز ",
             "star": 4,
@@ -55,6 +60,7 @@ const AllProducts =
         },
         {
             "id": 6,
+            "View" : 330,
             "ViP": true,
             "Offer": 70,
             "title": "کراپ زنانه",
@@ -66,6 +72,7 @@ const AllProducts =
         },
         {
             "id": 7,
+            "View" : 630,
             "ViP": false,
             "Offer": 25,
             "title": "دمبل",
@@ -77,6 +84,7 @@ const AllProducts =
         },
         {
             "id": 8,
+            "View" : 232,
             "ViP": false,
             "title": "دمبل حرفه ای",
             "star": 4,
@@ -87,6 +95,7 @@ const AllProducts =
         },
         {
             "id": 9,
+            "View" : 234,
             "ViP": false,
             "title": "مچ بند",
             "star": 5,
@@ -97,6 +106,7 @@ const AllProducts =
         },
         {
             "id": 10,
+            "View" : 212,
             "ViP": true,
             "Offer": 40,
             "title": "هودی زنانه",
@@ -108,6 +118,7 @@ const AllProducts =
         },
         {
             "id": 11,
+            "View" : 123,
             "ViP": false,
             "Offer": 25,
             "title": "تیشرت زنانه NCY",
@@ -120,6 +131,7 @@ const AllProducts =
         },
         {
             "id": 12,
+            "View" : 23,
             "ViP": false,
             "Offer": 5,
             "title": "شیکر",
@@ -131,6 +143,7 @@ const AllProducts =
         },
         {
             "id": 13,
+            "View" : 333,
             "ViP": false,
             "title": "تی‌شرت ورزشی مردانه",
             "star": 4,
@@ -142,6 +155,7 @@ const AllProducts =
         },
         {
             "id": 14,
+            "View" : 120,
             "ViP": false,
             "title": "کفش اسپرت مردانه",
             "star": 5,
@@ -153,6 +167,7 @@ const AllProducts =
         },
         {
             "id": 15,
+            "View" : 453,
             "ViP": false,
             "title": "کفش اسپرت مردانه",
             "star": 4,
@@ -164,6 +179,7 @@ const AllProducts =
         },
         {
             "id": 16,
+            "View" : 654,
             "ViP": true,
             "title": "کفش اسپرت مردانه",
             "star": 3,
@@ -175,6 +191,7 @@ const AllProducts =
         },
         {
             "id": 17,
+            "View" : 357,
             "ViP": false,
             "Offer": 40,
             "title": "کفش اسپرت مردانه",
@@ -187,6 +204,7 @@ const AllProducts =
         },
         {
             "id": 18,
+            "View" : 824,
             "ViP": false,
             "Offer": 30,
             "title": "کفش اسپرت مردانه",
@@ -199,6 +217,7 @@ const AllProducts =
         },
         {
             "id": 19,
+            "View" : 142,
             "ViP": false,
             "Offer": 10,
             "title": "کفش اسپرت مردانه",
@@ -211,6 +230,7 @@ const AllProducts =
         },
         {
             "id": 20,
+            "View" : 123,
             "ViP": false,
             "title": "کفش اسپرت مردانه",
             "star": 4,
@@ -222,6 +242,7 @@ const AllProducts =
         },
         {
             "Offer": 50,
+            "View" : 125,
             "ViP": false,
             "title": "ست ورزشی مردانه",
             "star": 5,
@@ -233,6 +254,7 @@ const AllProducts =
         },
         {
             "id": 22,
+            "View" : 231,
             "Offer": 25,
             "title": "ست ورزشی مردانه",
             "star": 4,
@@ -244,6 +266,7 @@ const AllProducts =
         },
         {
             "id": 23,
+            "View" : 241,
             "ViP": true,
             "Offer": 10,
             "title": "ست ورزشی مردانه",
@@ -256,6 +279,7 @@ const AllProducts =
         },
         {
             "id": 24,
+            "View" : 341,
             "ViP": false,
             "title": "تی‌شرت ورزشی مردانه",
             "star": 3,
@@ -267,6 +291,7 @@ const AllProducts =
         },
         {
             "id": 25,
+            "View" : 351,
             "ViP": false,
             "Offer": 45,
             "title": "تی‌شرت ورزشی مردانه",
@@ -279,6 +304,7 @@ const AllProducts =
         },
         {
             "id": 26,
+            "View" : 531,
             "ViP": false,
             "Offer": 10,
             "title": "تی‌شرت مردانه اسپرت",
@@ -291,6 +317,7 @@ const AllProducts =
         },
         {
             "id": 27,
+            "View" : 555,
             "ViP": true,
             "Offer": 25,
             "title": "ست ورزشی مردانه",
@@ -303,6 +330,7 @@ const AllProducts =
         },
         {
             "id": 28,
+            "View" : 321,
             "ViP": false,
             "title": "تی‌شرت مردانه",
             "star": 3,
@@ -314,6 +342,7 @@ const AllProducts =
         },
         {
             "id": 29,
+            "View" : 555,
             "ViP": false,
             "Offer": 25,
             "title": "تی‌شرت مردانه",
@@ -326,6 +355,7 @@ const AllProducts =
         },
         {
             "id": 30,
+            "View" : 521,
             "ViP": false,
             "title": "تی‌شرت زنانه",
             "star": 3,
@@ -337,6 +367,7 @@ const AllProducts =
         },
         {
             "id": 31,
+            "View" : 222,
             "ViP": false,
             "title": "تی‌شرت زنانه",
             "star": 4,
@@ -348,6 +379,7 @@ const AllProducts =
         },
         {
             "id": 32,
+            "View" : 145,
             "ViP": true,
             "Offer": 15,
             "title": "تی‌شرت زنانه",
@@ -360,6 +392,7 @@ const AllProducts =
         },
         {
             "id": 33,
+            "View" : 111,
             "ViP": false,
             "title": "تی‌شرت زنانه",
             "star": 3,
@@ -371,6 +404,7 @@ const AllProducts =
         },
         {
             "id": 34,
+            "View" : 2,
             "ViP": false,
             "Offer": 40,
             "title": "تی‌شرت زنانه",
@@ -383,6 +417,7 @@ const AllProducts =
         },
         {
             "id": 35,
+            "View" : 5,
             "ViP": true,
             "Offer": 30,
             "title": "تی‌شرت زنانه",
@@ -395,6 +430,7 @@ const AllProducts =
         },
         {
             "id": 36,
+            "View" : 6,
             "ViP": false,
             "Offer": 25,
             "title": "تی‌شرت زنانه",
@@ -407,6 +443,7 @@ const AllProducts =
         },
         {
             "id": 37,
+            "View" : 124,
             "ViP": false,
             "title": "تی‌شرت زنانه",
             "star": 4,
@@ -418,6 +455,7 @@ const AllProducts =
         },
         {
             "id": 38,
+            "View" : 66,
             "ViP": false,
             "Offer": 5,
             "title": "تی‌شرت زنانه",
@@ -430,6 +468,7 @@ const AllProducts =
         },
         {
             "id": 39,
+            "View" : 33,
             "ViP": false,
             "Offer": 10,
             "title": "تی‌شرت مردانه",
