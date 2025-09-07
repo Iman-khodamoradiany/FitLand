@@ -3,8 +3,6 @@ import ProductDetailsFirstRigth from "../../molecules/ProductDetailsM/ProductDet
 import ProductDetailsFirst from "../../molecules/ProductDetailsM/ProductDetailsFirstRigth"
 
 function ProductDetailsO({ Data }) {
-    console.log(Data);
-    
     return (
         <>
             <div >

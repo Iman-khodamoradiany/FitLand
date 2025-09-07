@@ -5,23 +5,40 @@ doing: */
 import Input from "../../atoms/Input/Input"
 import Icon from "../../atoms/Icon/Icon"
 import P from "../../atoms/Text/P"
+import { useDispatch } from "react-redux"
+import { useState } from "react";
+import { ProductsSearch, RemoveFilter } from "../../../../core/features/FilterProducts";
+import { Link } from "react-router-dom";
 function FirstHead() {
-  return (
+  const dispatch = useDispatch();
+  const [Value, setValue] = useState();
+
+  const InputHandler = (e) => {
+    const Values = e.target.value;
+    setValue(Values);
+
+    if (Values.length >= 3) {
+      dispatch(ProductsSearch(Values));
+    } else {
+      dispatch(RemoveFilter());
+    }
+  }; return (
     <>
       <div className="w-full flex flex-col md:flex-row  justify-between py-4 md:py-8   items-center gap-4 md:gap-0">
         <div className="flex w-full md:w-[20%] gap-3 justify-between md:justify-start">
           <Icon Icons={"fitland"} />
-          <div className="w-[60%] justify-center gap-1 font-semibold text-[#404040] items-center flex shadow-xl rounded-[10px] bg-white px-2 py-1">
+          <Link to={'Login'} className="w-[60%] justify-center gap-1 font-semibold text-[#404040] items-center flex shadow-xl rounded-[10px] bg-white px-2 py-1">
             <Icon Icons={"user"} />
             <P>ورود</P>
             <div className="w-[1px] bg-[#404040] h-[15px]" />
             <P>ثبت نام</P>
-          </div>
+          </Link>
         </div>
 
         <div dir="rtl" className="flex gap-2 outline-none w-full md:w-[60%] p-2 md:p-3 bg-[#F9F9F9] border-2 rounded-[16px] border-[#CBCBCB]">
           <Icon Icons={"search"} />
           <Input
+            onChange={(e) => InputHandler(e)}
             placeholder="جستجو"
             className="placeholder:text-sm md:placeholder:text-[1.2vw] bg-[#F9F9F9] placeholder:font-semibold outline-none w-full"
           />

@@ -2,13 +2,14 @@ import { Link } from "react-router-dom"
 import P from "../../atoms/Text/P"
 import RatingStar from "../RatingStar/RatingStar"
 import PersianNumber from "../../atoms/PersianNumber/PersianNumber"
+import Img from "../../atoms/Img/Img"
 
-function ProductsCard({ item , ...props }) {
+function ProductsCard({ item, ...props }) {
+    console.log(item.img)
     return (
         <Link {...props} to={`/ProductDetails/${item.id}`} className="flex rounded-lg justify-between items-start flex-col text-right bg-[#F9F9F9] overflow-hidden" dir="rtl">
-            <div className={`w-full h-[230px] bg-no-repeat bg-cover scale-[1] bg-transparent`}
-                style={{ backgroundImage: `url(${item.img[0]})` }}>
-                    
+            <div className={`w-full h-[230px] bg-no-repeat bg-cover scale-[1] bg-transparent`}>
+                <Img className={'w-full h-full'} src={item.img[0]} />
             </div>
             <div className="w-full h-1/2 flex justify-start items-start flex-col gap-3 p-3 text-[1.2vw]">
                 <div className="flex justify-between item-center w-full">

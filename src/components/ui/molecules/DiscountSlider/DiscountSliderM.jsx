@@ -4,8 +4,6 @@ import P from "../../atoms/Text/P"
 import SliderChild from "./SliderChild"
 function DiscountSliderM({Data }) {
     const data = useSelector(state => state.Products.Products)
-    console.log(data)
-
     return (
         <>
             <div className=" w-[100%] subtract   flex  flex-col">

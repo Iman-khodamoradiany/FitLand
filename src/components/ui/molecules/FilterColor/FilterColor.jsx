@@ -3,11 +3,26 @@ import Icon from "../../atoms/Icon/Icon"
 import P from "../../atoms/Text/P"
 import { ColorList } from "../../../../core/array/ColorLIst"
 import { AnimatePresence, motion } from "framer-motion";
-import { useState } from "react";
+import { useContext, useEffect, useState } from "react";
+import { DeleteFilterContext } from "../../organisms/FilterLIst/FilterList";
+import { useDispatch } from "react-redux";
+import { ProductsFilterColor } from "../../../../core/features/FilterProducts";
 
 function FilterColor() {
     const [isOpen, setIsOpen] = useState(false);
+    const [Active , setActive] = useState()
+    const {DeleteFilter, setDeleteFilter} = useContext(DeleteFilterContext);
+    const dispatch = useDispatch();
+    useEffect(() => {
+        DeleteFilter == false ?
+        setActive('') : ''
+    } , [DeleteFilter])
 
+    const HandelButton = (index , item) => {
+        setActive(index)
+        setDeleteFilter(true)
+        dispatch(ProductsFilterColor(item))
+    }
     return (
         <div className="w-full relative">
             <Button
@@ -26,7 +41,6 @@ function FilterColor() {
                     <P>رنگ</P>
                 </div>
             </Button>
-
             <AnimatePresence initial={false}>
                 {isOpen && (
                     <motion.div
@@ -37,10 +51,11 @@ function FilterColor() {
                         transition={{ duration: 0.4, ease: "easeInOut" }}
                         className="flex justify-end items-center mt-2 gap-2 overflow-hidden relative z-20"
                     >
-                        {ColorList.map((item, idx) => (
+                        {ColorList.map((item, index) => (
                             <Button
-                                key={idx}
-                                className="w-[25px] h-[25px] rounded-full cursor-pointer"
+                            onClick={() => HandelButton(index , item)}
+                                key={index}
+                                className={`${Active === index ? 'border-[black] border-[2px]' : ''} w-[25px] h-[25px] rounded-full cursor-pointe`}
                                 style={{ backgroundColor: item }}
                             />
                         ))}

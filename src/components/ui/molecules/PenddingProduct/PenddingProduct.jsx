@@ -5,7 +5,7 @@ import RatingStar from "../RatingStar/RatingStar"
 function PenddingProducts() {
     const test = ['','','','','','']
     return (
-        <div className="grid grid-cols-[1fr_1fr_1fr] w-full gap-5" dir="rtl">
+        <div className="grid grid-cols-[1fr_1fr_1fr] w-full gap-5 " dir="rtl">
             {test.slice(0 , 6).map(() => (
                 <div className="flex justify-start items-start flex-col text-right animate-pulse bg-[#F9F9F9] rounded-[15px_15px_0_0] overflow-hidden">
                     <div className={`w-full h-[250px] bg-no-repeat bg-cover bg-center bg-[#EDEDED]`}></div>
