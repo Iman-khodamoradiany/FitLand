@@ -1,7 +1,12 @@
 import { configureStore } from "@reduxjs/toolkit";
 import ProductsSlice from '../core/features/FilterProducts'
+import ideaReducer from "../core/features/ideaSlice/";
+ import cartSlice from "../core/features/CartSlice"
 export const store = configureStore({
     reducer: {
-        Products: ProductsSlice
+        Products: ProductsSlice,
+         idea: ideaReducer,
+         cart: cartSlice,
+
     }
 })

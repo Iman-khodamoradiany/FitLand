@@ -1,6 +1,6 @@
 import Icon from "../../atoms/Icon/Icon"
 
-function RatingStar({Ratint = 0}) {
+function RatingStar({Ratint = 0 ,}) {
     const Liststars = []
     for (let i = 0; i < 5; i++) {
         if(Ratint > 0){

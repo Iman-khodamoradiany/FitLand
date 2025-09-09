@@ -39,6 +39,16 @@
     height: 80vh;
 }
 
+.subtract2 {
+    background-image: url("../public//Homepage//Subtract2.png");
+    object-fit: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    width: 100%;
+    height: 80vh;
+}
+
 .ImageBackground3 {
     background-image: url("../public/Homepage/grandpa.png");
     object-fit: cover;
@@ -50,6 +60,56 @@
 }
 
 
+.but  {
+    margin-top: 20px;
+    border: 1px solid #ffffff;
+    border-radius: 4px;
+    cursor: pointer;
+    background: #ffffff;
+
+    display: flex;
+    justify-content: center;
+}
+
+.not  {
+    margin-top: 20px;
+    background: #EDEDED;
+    border-radius: 4px;
+    color: white;
+    cursor: pointer;
+
+}
+
+
+.no button {
+    width: 100%;
+    padding: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #194165;
+    background: #CFE8FF;
+    border-radius: 8px;
+    font-size: 1.6vw;
+    cursor: pointer;
+
+}
+
+.yes button {
+    margin-top: 20px;
+    border: 1px solid #ffffff;
+    border-radius: 8px;
+    width: 100%;
+    cursor: pointer;
+    font-size: 1.6vw;
+    padding: 5px;
+
+    background: transparent;
+    border: none;
+    color: #194165;
+    display: flex;
+    justify-content: center;
+}
 
 @font-face {
     font-family: IranSanse;

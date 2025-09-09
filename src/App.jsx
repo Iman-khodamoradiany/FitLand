@@ -10,6 +10,7 @@ import ProductDetailsPage from './components/ui/pages/ProductDetails/ProductDeta
 
 import { useDispatch } from 'react-redux'
 import { fetchProducts } from './core/features/FilterProducts'
+import ProductBuyPage from './components/ui/pages/ProductBuy/ProductBuyPage'
 
 
 function App() {
@@ -25,6 +26,7 @@ function App() {
         <Route path="/" element={<HomePage />} />
         <Route path='/productpage' element={<ProductsPage />} />
         <Route path='/ProductDetails/:id' element={<ProductDetailsPage />} />
+        <Route path='/ProductBuy' element={<ProductBuyPage/>} />
 
       </Routes>
     </Layout>
