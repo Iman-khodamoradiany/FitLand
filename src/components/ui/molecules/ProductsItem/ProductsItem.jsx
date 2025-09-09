@@ -1,6 +1,5 @@
 
 import ProductsCard from "../ProductCard/ProductsCard";
-
 function ProductsItem({ items = [] , id}) {
     console.log(items)
 

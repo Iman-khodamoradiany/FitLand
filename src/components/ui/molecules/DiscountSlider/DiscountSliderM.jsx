@@ -5,8 +5,6 @@ import SliderChild from "./SliderChild"
 import Icon from "../../atoms/Icon/Icon"
 function DiscountSliderM({Data ,id} ) {
     const data = useSelector(state => state.Products.Products)
-    console.log(data)
-
     return (
         <>
             <div className=" w-[100%] subtract   flex  flex-col">

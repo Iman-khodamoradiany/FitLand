@@ -1,14 +1,24 @@
-import Header from "../ui/organisms/Header/Header"
+import Footer from "../ui/organisms/Footer/Footer";
+import Header from "../ui/organisms/Header/Header";
+import LoginPage from "../ui/pages/LoginPage/LoginPage";
+import { useLocation } from "react-router-dom";
 
-function Layout({children}){
-    return(
+function Layout({ children }) {
+  const location = useLocation();
+
+  return (
+    <div>
+      {location.pathname === "/Login" ? (
+        <LoginPage />
+      ) : (
         <div>
-          <div>
-            <Header/>
-          </div>
-            <main>{children}</main>
-            <footer></footer>
+          <Header />
+          <main>{children}</main>
+          <Footer />
         </div>
-    )
+      )}
+    </div>
+  );
 }
-export default Layout
+
+export default Layout;

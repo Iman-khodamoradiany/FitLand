@@ -10,7 +10,6 @@ import FilterList from "../../organisms/FilterLIst/FilterList"
 function ProductsPage() {
     const [currentItem, setCurrentItem] = useState();
     const data = useSelector(state => state.Products);
-    console.log(data)
     return (
         <div>
             <Breadcrumb />

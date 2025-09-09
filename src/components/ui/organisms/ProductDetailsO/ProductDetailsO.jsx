@@ -9,6 +9,7 @@ import { Send } from "lucide-react";
 import { SendIdea } from "../../molecules/ProductDetailsM/SendIdea";
 import { ShowIdea } from "../../molecules/ProductDetailsM/ShowIdea";
 function ProductDetailsO({ Data }) {
+
     console.log(Data);
     const threeitem = [
         { id: 3, name: "نظرات " },
@@ -18,6 +19,7 @@ function ProductDetailsO({ Data }) {
     const [Active, setActive] = useState(1)
     const data = useSelector(state => state.Products.Products)
     const filterProduct = data.filter(item => item.ViP == true || item.Offer !== undefined)
+
 
 
     return (

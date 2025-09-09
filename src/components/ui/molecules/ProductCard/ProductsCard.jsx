@@ -2,12 +2,13 @@ import { Link } from "react-router-dom"
 import P from "../../atoms/Text/P"
 import RatingStar from "../RatingStar/RatingStar"
 import PersianNumber from "../../atoms/PersianNumber/PersianNumber"
+
 import Icon from "../../atoms/Icon/Icon"
 
 function ProductsCard({ id, item, ...props }) {
     console.log(item);
     console.log(item.Offer);
-        
+
 
     return (
         <>
@@ -66,14 +67,11 @@ function ProductsCard({ id, item, ...props }) {
                         )
                     }
                 </Link >
-            ): ""} 
+            ) : ""}
 
 
         </>
 
-
-
     )
 }
-
 export default ProductsCard
