@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom"
 import Icon from "../../atoms/Icon/Icon"
 import P from "../../atoms/Text/P"
 
@@ -7,7 +8,7 @@ function DesignLogin() {
             <div className="flex justify-start items-center flex-col gap-8">
                 <Icon Icons={'Logo'} />
                 <div className="flex justify-end items-center text-[1.2vw] text-white gap-2">
-                    <P>برگشت به صفحه اصلی</P>
+                    <Link to={'/'}>برگشت به صفحه اصلی</Link>
                     <Icon Icons={'LoginIcon'} />
                 </div>
             </div>
