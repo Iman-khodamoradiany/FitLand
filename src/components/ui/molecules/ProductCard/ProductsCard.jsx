@@ -43,12 +43,13 @@ function ProductsCard({ id, item, ...props }) {
                         <div className="text-[1.1vw]">
                             <P><PersianNumber Number={item.Price} /> تومان</P>
                         </div>
-                        {item.size && (
+                        {item.sizestring && (
+
 
 
                             <div className="flex ">
 
-                                <P className={"w-[100%] text-[#404040]"}>{` از سایز ${item.size[0]} تا ${item.size[item.size.length - 1]}`}</P>
+                                <P className={"w-[100%] text-[#404040]"}>{` از سایز ${item.sizestring[0]} تا ${item.sizestring[item.sizestring.length - 1]}`}</P>
 
 
                             </div>

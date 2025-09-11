@@ -29,58 +29,60 @@ function FirstHead() {
 
 
 
-return (
+  return (
 
-  <div className="w-full flex flex-col md:flex-row  justify-between py-4 md:py-8   items-center gap-4 md:gap-0">
-    <div className="flex w-full md:w-[20%] gap-3 justify-between md:justify-start">
+    <div className="w-full flex flex-col md:flex-row  justify-between py-4 md:py-8 items-center gap-4 md:gap-0">
+      <div className="flex w-full md:w-[100%] gap-3 justify-between md:justify-start">
 
-      <div>
-        <Icon Icons={"fitland"} />
-        {cartItems.length}
-      </div>
-
-      <div className="w-[60%] justify-center gap-1 font-semibold text-[#404040] items-center flex shadow-xl rounded-[10px] bg-white px-2 py-1">
+        <div className="w-[100%] justify-center gap-1 font-semibold text-[#404040] items-center flex shadow-xl rounded-[10px] bg-white px-2 py-1">
 
 
-        <div className="w-full flex flex-col md:flex-row  justify-between py-4 md:py-8   items-center gap-4 md:gap-0">
-          <div className="flex w-full md:w-[20%] gap-3 justify-between md:justify-start">
-            <Icon Icons={"fitland"} />
-            <Link to={'Login'} className="w-[60%] justify-center gap-1 font-semibold text-[#404040] items-center flex shadow-xl rounded-[10px] bg-white px-2 py-1">
+          <div className="w-full flex flex-col md:flex-row  justify-between py-4 md:py-8   items-center gap-4 md:gap-0">
+            <div className="flex w-full md:w-[20%] gap-3 justify-between md:justify-start">
 
-              <Icon Icons={"user"} />
-              <P>ورود</P>
-              <div className="w-[1px] bg-[#404040] h-[15px]" />
-              <P>ثبت نام</P>
+              <Link to={"/ProductBuy"}
+          
+
+              >
+                <Icon Icons={"fitland"} />
+                {cartItems.length}
+              </Link>
+              <Link to={'Login'} className="w-[60%] justify-center gap-1 font-semibold text-[#404040] items-center flex shadow-xl rounded-[10px] bg-white px-2 py-1">
+
+                <Icon Icons={"user"} />
+                <P>ورود</P>
+                <div className="w-[1px] bg-[#404040] h-[15px]" />
+                <P>ثبت نام</P>
+              </Link>
+            </div>
+
+            <div dir="rtl" className="flex gap-2 outline-none w-full md:w-[60%] p-2 md:p-3 bg-[#F9F9F9] border-2 rounded-[16px] border-[#CBCBCB]">
+              <Icon Icons={"search"} />
+              <Input
+                onChange={(e) => InputHandler(e)}
+                placeholder="جستجو"
+                className="placeholder:text-sm md:placeholder:text-[1.2vw] bg-[#F9F9F9] placeholder:font-semibold outline-none w-full"
+              />
+            </div>
+
+
+            <Link to={"/"}
+
+              className="text-[#868686] w-full md:w-[15%] flex flex-col items-end justify-end text-xs md:text-[0.8vw]">
+
+
+              <Icon Icons={"fit"} />
+              <P>فروشگاه لوازم ورزشی فیت‌لند</P>
+
             </Link>
           </div>
-
-          <div dir="rtl" className="flex gap-2 outline-none w-full md:w-[60%] p-2 md:p-3 bg-[#F9F9F9] border-2 rounded-[16px] border-[#CBCBCB]">
-            <Icon Icons={"search"} />
-            <Input
-              onChange={(e) => InputHandler(e)}
-              placeholder="جستجو"
-              className="placeholder:text-sm md:placeholder:text-[1.2vw] bg-[#F9F9F9] placeholder:font-semibold outline-none w-full"
-            />
-          </div>
-
-
-          <Link to={"/"}
-
-            className="text-[#868686] w-full md:w-[15%] flex flex-col items-end justify-end text-xs md:text-[0.8vw]">
-
-
-            <Icon Icons={"fit"} />
-            <P>فروشگاه لوازم ورزشی فیت‌لند</P>
-
-          </Link>
         </div>
       </div>
     </div>
-  </div>
 
 
 
-)
+  )
 }
 
 

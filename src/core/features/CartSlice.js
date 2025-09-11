@@ -11,6 +11,7 @@ const cartSlice = createSlice({
             state.cart.push(action.payload.SelectProduct)
 
         },
+        
         PluseCount: (state , action) => {
             const HasItem = state.cart.find(item => item.id == action.payload.SelectProduct.id)
             HasItem.count ++ 
@@ -19,7 +20,7 @@ const cartSlice = createSlice({
 
         removeFromCart: (state, action) => {
             state.cart.splice(action.payload.index, 1)
-        }
+        },
 
         // removeFromCart : (state ,action) => {
         //     state.cart =state.cart.filter(x => x.id !== action.payload.id)

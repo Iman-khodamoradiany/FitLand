@@ -15,7 +15,7 @@ function ProductDetailsFirstLeft() {
     const cart = useSelector(state => state.cart.cart)
     console.log(cart)
     const [active, setActive] = useState(null)
-    
+    const [color, setcolor] = useState("")
     const [number, SetNumber] = useState(0)
     const Dispatch = useDispatch();
 
@@ -23,43 +23,45 @@ function ProductDetailsFirstLeft() {
 
     useEffect(() => {
         Dispatch(fetchProducts())
-    } , [])
+    }, [])
 
     const HandelAddCart = (item) => {
         const FG = cart.find(PR => PR.id == item.SelectProduct.id)
         console.log(FG)
-        if(FG){
+        if (FG) {
             Dispatch(PluseCount(item))
-        }else{
+        } else {
             Dispatch(addtoCart(item))
         }
     }
 
 
-    const Data =  JSON.parse(localStorage.getItem("Products"))
+    const Data = JSON.parse(localStorage.getItem("Products"))
     const FindHome = Data.find((item) => item.id == id);
-    
+
 
 
     const SelectProduct = {
-         id: FindHome.id, 
+        id: FindHome.id,
         title: FindHome.title,
         category: "",
         img: FindHome.img,
-        price: FindHome.Price,
-        Offer:FindHome.Offer,
+        Price: FindHome.Price,
+        Offer: FindHome.Offer,
         size: FindHome.size,
-        Colors:FindHome.Colors,
-        Description:FindHome.Description,
+        Colors: color,
+        Description: FindHome.Description,
         icon: "",
-        count:0,
+        count: 0,
     }
 
-    function HandleButton(id){
+    function HandleButton(id, item) {
+        setcolor(item);
         console.log(id);
         setActive(id)
-        
+
     }
+    console.log(SelectProduct);
 
 
     function Increase() {
@@ -195,30 +197,30 @@ function ProductDetailsFirstLeft() {
                 <Filter />
             </div>
 
-{FindHome && (
-  <div className="w-full flex-col flex justify-end items-end">
-    <P className="text-lg sm:text-xl md:text-[1.6vw]">رنگ</P>
-    <div>
-      <div className="flex justify-end gap-2 sm:gap-4 flex-wrap">
-        {FindHome.Colors?.map((color, index) => (
-          <Button
-            key={index}
-            onClick={() => HandleButton(index)}
-            className={`${active === index ? "not" : "but"} flex gap-1 items-center px-2 py-1 hover:scale-105 transition-transform duration-200`}
-          >
-            <span className="text-xs sm:text-sm md:text-[0.9vw] mt-1 text-[#404040]">
-              {color}
-            </span>
-            <div
-              className="p-3 rounded-full border shadow"
-              style={{ backgroundColor: color }}
-            ></div>
-          </Button>
-        ))}
-      </div>
-    </div>
-  </div>
-)}
+            {FindHome && (
+                <div className="w-full flex-col flex justify-end items-end">
+                    <P className="text-lg sm:text-xl md:text-[1.6vw]">رنگ</P>
+                    <div>
+                        <div className="flex justify-end gap-2 sm:gap-4 flex-wrap">
+                            {FindHome.Colors?.map((color, index) => (
+                                <Button
+                                    key={index}
+                                    onClick={() => HandleButton(index, color)}
+                                    className={`${active === index ? "not" : "but"} flex gap-1 items-center px-2 py-1 hover:scale-105 transition-transform duration-200`}
+                                >
+                                    <span className="text-xs sm:text-sm md:text-[0.9vw] mt-1 text-[#404040]">
+                                        {color}
+                                    </span>
+                                    <div
+                                        className="p-3 rounded-full border shadow"
+                                        style={{ backgroundColor: color }}
+                                    ></div>
+                                </Button>
+                            ))}
+                        </div>
+                    </div>
+                </div>
+            )}
 
 
             <div className="sm:flex flex    sm:items-center      sm:w-full sm:justify-between gap-4">
@@ -236,21 +238,25 @@ function ProductDetailsFirstLeft() {
                 <div
                     onClick={notify}
                     className="rounded-sm w-full sm:w-[55%] sm:flex sm:justify-center sm:items-center  ">
-                    
-                    <Link to={"/ProductBuy"}
-                                onClick={() => HandelAddCart({SelectProduct,id})}
-                    
+
+                    <Button
                         
-                        className="rounded-[10px] text-sm sm:text-base md:text-[1.1vw] flex justify-center items-center gap-2 p-3 sm:p-4 w-full text-white bg-[#FA541C]">
+
+                        onClick={() => Dispatch(HandelAddCart({ SelectProduct,id }))}
+
+                        className="rounded-[10px] text-sm sm:text-base md:text-[1.1vw] flex justify-center items-center gap-2 p-3 sm:p-4 w-full text-white bg-[#FA541C]"
+                    >
+
                         <P>افزودن به سبد خرید</P>
                         <Icon Icons="basket" />
-                    </Link >
-                  
+                    </Button>
+
+
 
 
                     <ToastContainer />
                 </div>
-                <div className="w-[55%] sm:w-[20%] flex justify-center  items-end z-40 bg-black">
+                <div className="w-[55%] sm:w-[20%] flex justify-center  items-end z-40 ">
                     <div className="flex w-full sm:w-[90%] rounded-[8px] p-3 sm:py-3.5 bg-slate-50 border-2 gap-4 justify-center items-center border-[#FA541C]">
                         <div className="flex justify-center items-center">
                             <Button
@@ -276,7 +282,7 @@ function ProductDetailsFirstLeft() {
                         >
 
                             <Button
-                                onClick={() => HandelAddCart({SelectProduct})}
+                                onClick={() => HandelAddCart({ SelectProduct })}
 
                                 style={{
                                     borderRadius: "30px",

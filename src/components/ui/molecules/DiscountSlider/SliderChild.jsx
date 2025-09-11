@@ -18,11 +18,7 @@ export default function SliderChild({ items = [], Show = 3, id }) {
           prevEl: ".custom-prev",
           nextEl: ".custom-next",
         }}
-<<<<<<< HEAD
         className="flex w-[85%] py-10"
-=======
-        className="flex justify-center items-center w-[85%] py-10"
->>>>>>> 00f58637ffb0afc6c2e366dae30dd6e3f0d6c41b
       >
         {items.map((item, index) => (
           <SwiperSlide key={index}>
