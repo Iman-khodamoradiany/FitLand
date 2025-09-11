@@ -5,7 +5,7 @@ import P from "../../atoms/Text/P"
 import { useFormik } from "formik"
 import * as Yup from 'yup';
 
-function FormLogin() {
+function FormLogin({setStep}) {
     const formik = useFormik({
         initialValues: {
             Email: '',
@@ -17,6 +17,7 @@ function FormLogin() {
         }),
         onSubmit: values => {
             alert(JSON.stringify(values, null, 2))
+            setStep(2)
         }
     })
 
