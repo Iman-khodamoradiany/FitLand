@@ -24,6 +24,7 @@
     "react-redux": "^9.2.0",
     "react-router-dom": "^7.8.2",
     "react-slick": "^0.31.0",
+    "reactjs-otp-input": "^2.0.10",
     "swiper": "^11.2.10",
     "topersiannumber": "^1.0.5",
     "yup": "^1.7.0"

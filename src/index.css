@@ -56,6 +56,11 @@
     src: url(../public/Font/Vazirmatn-Medium.ttf);
 }
 
+@font-face {
+    font-family: SetTahoma;
+    src: url(../public/Font/W\ tahoma\ .ttf);
+}
+
 * {
     font-family: IranSanse;
 }

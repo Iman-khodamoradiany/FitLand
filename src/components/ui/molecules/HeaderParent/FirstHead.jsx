@@ -6,13 +6,25 @@ import Input from "../../atoms/Input/Input"
 import Icon from "../../atoms/Icon/Icon"
 import P from "../../atoms/Text/P"
 import { useDispatch } from "react-redux"
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { ProductsSearch, RemoveFilter } from "../../../../core/features/FilterProducts";
 import { Link } from "react-router-dom";
+import { useAthu } from "../../../../context/AuthProvider";
+import UserApi from "../../../../services/Login";
 function FirstHead() {
   const dispatch = useDispatch();
   const [Value, setValue] = useState();
+  const [FindUser, setFindUser] = useState();
 
+  useEffect(() => {
+    const GetAllUser = async () => {
+      const response = await UserApi.get('/LoginUser');
+      console.log(localStorage.getItem('site'))
+      const Find = response.data.find(item => item.token == JSON.parse(localStorage.getItem('site')).token)
+      setFindUser(Find)
+    }
+    GetAllUser();
+  }, [])
   const InputHandler = (e) => {
     const Values = e.target.value;
     setValue(Values);
@@ -27,11 +39,16 @@ function FirstHead() {
       <div className="w-full flex flex-col md:flex-row  justify-between py-4 md:py-8   items-center gap-4 md:gap-0">
         <div className="flex w-full md:w-[20%] gap-3 justify-between md:justify-start">
           <Icon Icons={"fitland"} />
-          <Link to={'Login'} className="w-[60%] justify-center gap-1 font-semibold text-[#404040] items-center flex shadow-xl rounded-[10px] bg-white px-2 py-1">
-            <Icon Icons={"user"} />
-            <P>ورود</P>
-            <div className="w-[1px] bg-[#404040] h-[15px]" />
-            <P>ثبت نام</P>
+          <Link to={FindUser ? `${FindUser.role}` : '/login'} className={`w-2/3  gap-1 line-clamp-2 font-semibold text-[#404040] items-center flex shadow-xl rounded-[10px] bg-white px-2 py-1`}>
+            {FindUser ?
+              <p className="text-right">{FindUser.UserName}</p> :
+              <div className="w-full justify-center items-center flex">
+                <Icon Icons={"user"} />
+                <P>ورود</P>
+                <div className="w-[1px] bg-[#404040] h-[15px]" />
+                <P>ثبت نام</P>
+              </div>
+            }
           </Link>
         </div>
 

@@ -8,27 +8,42 @@ import Layout from './components/Layout/Latyout'
 
 import ProductDetailsPage from './components/ui/pages/ProductDetails/ProductDetailsPage'
 
-import { useDispatch } from 'react-redux'
+import { useDispatch, useSelector } from 'react-redux'
 import { fetchProducts } from './core/features/FilterProducts'
 import LoginPage from './components/ui/pages/LoginPage/LoginPage'
+import AuthProvider from './context/AuthProvider'
+import { fetchUser } from './core/features/UserLogin'
+import PrivateRoute from './core/PrivateRoute/PrivateRoute'
 
 
 function App() {
   const dispatch = useDispatch();
   useEffect(() => {
     dispatch(fetchProducts())
+    dispatch(fetchUser())
   }, [])
 
+  const state = useSelector((state) => state.Users.User)
+  console.log(state)
 
   return (
-    <Layout>
-      <Routes>
-        <Route path="/" element={<HomePage />} />
-        <Route path='/productpage' element={<ProductsPage />} />
-        <Route path='/ProductDetails/:id' element={<ProductDetailsPage />} />
-        <Route path='/Login' element={<LoginPage />} />
-      </Routes>
-    </Layout>
+    <AuthProvider>
+      <Layout>
+        <Routes>  
+          <Route element={<PrivateRoute />}>
+            <Route path="/" element={<HomePage />} />
+            <Route path="/productpage" element={<ProductsPage />} />
+            <Route path="/ProductDetails/:id" element={<ProductDetailsPage />} />
+          </Route>
+
+          <Route element={<PrivateRoute role="admin" />}>
+            <Route path="/admin" element={<h1>Admin Page</h1>} />
+          </Route>
+
+          <Route path="/Login" element={<LoginPage />} />
+        </Routes>
+      </Layout>
+    </AuthProvider>
   )
 }
 
