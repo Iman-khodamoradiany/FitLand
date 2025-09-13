@@ -6,14 +6,14 @@
  * products, and an icon.
  */
 
+import { Link } from "react-router-dom"
+import Button from "../../atoms/Button/Button"
 import Icon from "../../atoms/Icon/Icon"
 import P from "../../atoms/Text/P"
 import Navbar from "../../molecules/Navbar"
 
 function ThreeItems() {
-    const list = [
-        { link: "/productpage", titel: "  مشاهده  محصولات  " },
-    ]
+    
     return (
         <>
             <div className="w-[100%] flex flex-col gap-4  bg-white">
@@ -27,16 +27,16 @@ function ThreeItems() {
                     </P>
                 </div>
                 <div className="w-[100%]  p-3 gap-2  flex justify-center items-center  text-[#FFFFFF] rounded-[10px]  bg-[#FA541C]">
-                    <Navbar
-                        list={list}
-                        type={true}
+                    <Link
+                       to={"/productpage"}
+                        
                         className=" flex justify-center items-center   text-[#FFFFFF] rounded-[10px]  bg-[#FA541C]"
                     >
                         <P>
                             مشاهده همه محصولات
                         </P>
 
-                    </Navbar>
+                    </Link>
                     <Icon Icons={"flash1"} />
                 </div>
             </div>

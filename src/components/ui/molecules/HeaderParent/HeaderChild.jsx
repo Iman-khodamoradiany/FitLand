@@ -12,13 +12,9 @@ import P from "../../atoms/Text/P"
 import Navbar from "../Navbar"
 
 function HeaderChild() {
-  const list =[
-    { link:"/productpage", titel:"شیکر و جاگ"},
-    { link:"/productpage", titel:"لوازم ورزشی"},
-    { link:"/productpage", titel:"بچگانه"},
-    { link:"/productpage", titel:"زنانه"},
-    { link:"/productpage", titel:"مردانه"},
-  ]
+
+  const list =[ { link:"/productpage", titel:"شیکر و جاگ"}, { link:"/productpage", titel:"لوازم ورزشی"}, { link:"/productpage", titel:"بچگانه"}, { link:"/productpage", titel:"زنانه"}, { link:"/productpage", titel:"مردانه"}, ]
+
   return (
     <>
       <div className="bg-[#F9F9F9] w-[100%] hidden flex-col md:flex-row  md:flex rounded-[20px] justify-between items-center mx-auto">

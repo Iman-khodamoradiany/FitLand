@@ -1,12 +1,13 @@
 
 import ProductsCard from "../ProductCard/ProductsCard";
+function ProductsItem({ items = [] , id}) {
+    console.log(items)
 
-function ProductsItem({ items = [] }) {
     return (
         <div className="grid grid-cols-[1fr_1fr_1fr] mt-3 my-7 gap-5 w-full" dir="rtl">
             {items.map((item) => (
 
-                <ProductsCard item={item} />
+                <ProductsCard item={item} id={id}/>
             ))}
         </div>
     )

@@ -16,7 +16,7 @@ function ProductsPage() {
             <div className="flex justify-between pl-3 items-start w-[85%] mx-auto mt-10 gap-5">
                 <div className="w-full py-1 flex justity-center items-center flex-col">
                     <SortingBar />
-                    {data.Loding ? <PenddingProducts /> : <ProductsItem items={currentItem} />}
+                    {data.Loding ? <PenddingProducts /> : <ProductsItem items={currentItem } id={1}  />}
                     <Pagination data={data.Products} setCurrentItems={setCurrentItem} ShowItem={9} />
                 </div>
                 <FilterList />
@@ -25,3 +25,5 @@ function ProductsPage() {
     )
 }
 export default ProductsPage
+
+
