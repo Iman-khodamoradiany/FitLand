@@ -4,13 +4,27 @@ import Input from "../../atoms/Input/Input"
 import P from "../../atoms/Text/P"
 import { useFormik } from "formik"
 import * as Yup from 'yup';
+import { useEffect, useState } from "react"
+import UserApi from "../../../../services/Login"
+import { useAthu } from "../../../../context/AuthProvider"
 
-function RegistrationForm() {
+function RegistrationForm({ setDate, Data }) {
     const navigate = useNavigate();
+    const [AllUser, setAllUser] = useState();
+    const Auth = useAthu();
+
+    useEffect(() => {
+        const GetAllUser = async () => {
+            const respose = UserApi.get('/LoginUser')
+            setAllUser((await respose).data)
+        }
+        GetAllUser();
+    }, [])
+
     const formik = useFormik({
         initialValues: {
             UserName: '',
-            PhoneNumber: '',
+            PhoneNumber: Data.phoneNumber,
             Email: ''
         },
         validationSchema: Yup.object({
@@ -24,7 +38,19 @@ function RegistrationForm() {
         }),
         onSubmit: values => {
             alert(JSON.stringify(values, null, 2))
-            navigate("/")
+            console.log(Data)
+            const newUser = {
+                ...Data,
+                id: AllUser?.length || 0,
+                email: values.Email,
+                phoneNumber: values.PhoneNumber,
+                UserName: values.UserName,
+                role: "user",
+                token: `token-jwt${AllUser.length}`,
+            };
+
+            setDate(newUser);
+            Auth.SignUp(newUser);
         }
     })
     return (

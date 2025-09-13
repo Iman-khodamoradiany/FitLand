@@ -22,7 +22,6 @@ const ProductsSlice = createSlice({
     reducers: {
         ViewProducts: (state, action) => {
             const AllProduct = JSON.parse(localStorage.getItem('Products'))
-            console.log(AllProduct)
             state.Products = [...AllProduct].sort((a, b) => b.view - a.view)
 
 
@@ -45,14 +44,11 @@ const ProductsSlice = createSlice({
         ProductFilterSize: (state, action) => {
             const AllProduct = JSON.parse(localStorage.getItem('Products'));
             const findProduct = AllProduct.filter(item => item.sizestring)
-            console.log(findProduct)
             state.Products = findProduct.filter(item => item.sizestring.includes(action.payload))
         },
-        ProductsSearch: (state , action) => {
+        ProductsSearch: (state, action) => {
             const AllProducts = JSON.parse(localStorage.getItem('Products'))
-            console.log(action.payload)
             state.Products = AllProducts.filter(item => item.title.includes(action.payload))
-            console.log(state.Products)
         },
         RemoveFilter: (state, action) => {
             state.Products = JSON.parse(localStorage.getItem('Products'))
@@ -79,7 +75,7 @@ const ProductsSlice = createSlice({
 })
 
 export default ProductsSlice.reducer
-export const {ProductsSearch, ProductsOffer, RemoveFilter, ProductsFilterPriceMin, ProductsFiltlerPriceMax, ProductsFilterColor, ProductFilterSize,
+export const { ProductsSearch, ProductsOffer, RemoveFilter, ProductsFilterPriceMin, ProductsFiltlerPriceMax, ProductsFilterColor, ProductFilterSize,
     ViewProducts
 } = ProductsSlice.actions
 export { fetchProducts }

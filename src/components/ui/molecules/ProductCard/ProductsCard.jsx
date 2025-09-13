@@ -5,7 +5,6 @@ import PersianNumber from "../../atoms/PersianNumber/PersianNumber"
 import Img from "../../atoms/Img/Img"
 
 function ProductsCard({ item, ...props }) {
-    console.log(item.img)
     return (
         <Link {...props} to={`/ProductDetails/${item.id}`} className="flex rounded-lg justify-between items-start flex-col text-right bg-[#F9F9F9] overflow-hidden" dir="rtl">
             <div className={`w-full h-[230px] bg-no-repeat bg-cover scale-[1] bg-transparent`}>

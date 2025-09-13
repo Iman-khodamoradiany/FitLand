@@ -1,3 +1,6 @@
+import { Await } from "react-router-dom";
+import { useAthu } from "../../../../context/AuthProvider";
+import UserApi from "../../../../services/Login";
 import Button from "../../atoms/Button/Button"
 import Icon from "../../atoms/Icon/Icon";
 import Input from "../../atoms/Input/Input"
@@ -5,7 +8,9 @@ import P from "../../atoms/Text/P"
 import { useFormik } from "formik"
 import * as Yup from 'yup';
 
-function FormLogin({setStep}) {
+function FormLogin({ setStep, setDate, Data }) {
+    console.log(Data)
+    const auth = useAthu();
     const formik = useFormik({
         initialValues: {
             Email: '',
@@ -13,13 +18,26 @@ function FormLogin({setStep}) {
         validationSchema: Yup.object({
             Email: Yup.string()
                 .required('لطفا شماره همراه خود را به صورت صحیح وارد نمایید')
-
         }),
-        onSubmit: values => {
+        onSubmit: (values) => {
             alert(JSON.stringify(values, null, 2))
+            const Email = values.Email
+
+            if (/^\d+$/.test(values.Email)) {
+                setDate({
+                    ...Data,
+                    phoneNumber: Number(values.Email)
+                })
+            } else {
+                setDate({
+                    ...Data,
+                    email: values.Email
+                })
+            }
             setStep(2)
         }
     })
+
 
     return (
         <form
