@@ -5,12 +5,9 @@ import HomePage from './components/ui/pages/HomePage/Homepage'
 import { Route, Routes } from 'react-router-dom'
 import Layout from './components/Layout/Latyout'
 import ProductDetailsPage from './components/ui/pages/ProductDetails/ProductDetailsPage'
-<<<<<<< HEAD
 import { useDispatch } from 'react-redux'
-=======
 
 import { useDispatch, useSelector } from 'react-redux'
->>>>>>> 6a2aa0a7210ef7f85d96b7d84603888c0c9c76ae
 import { fetchProducts } from './core/features/FilterProducts'
 import ProductBuyPage from './components/ui/pages/ProductBuy/ProductBuyPage'
 
