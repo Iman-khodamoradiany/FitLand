@@ -1,27 +1,36 @@
 import { Link } from "react-router-dom";
 import Icon from "../../atoms/Icon/Icon";
 import P from "../../atoms/Text/P";
+import { useLocation } from "react-router-dom";
+import { list } from "postcss";
 
-function Breadcrumb(){
-    return(
+function Breadcrumb() {
+    const loaction = useLocation();
+    const loc = loaction.pathname.slice(0)
+    console.log(loc);
+    
+    return (
         <div className="flex justify-start items-center gap-4 w-[85%] my-5 mx-auto" dir={'rtl'}>
             <div className="text-[#ADADAD]">
-                <Link to={'زنانه'}>زنانه</Link>
+                <span>Pages</span>{loaction.pathname}{loaction.pathname == "/productpage" && ""}
             </div>
             <div>
-                <Icon  Icons={'LeftArrow'} />
+                <Icon Icons={'LeftArrow'} />
             </div>
             <div className="text-[#ADADAD]">
-                <Link to={'لباس زنانه'}>لباس زنانه</Link>
+                <div className="Text-left2" >{loc} {loaction.pathname == "/" && <>pro</>}</div>
+
             </div>
             <div>
-                <Icon Icons={'LeftArrow'}/>
+                <Icon Icons={'LeftArrow'} />
             </div>
             <div className="text-[#242424]">
-                <Link to={'تیشرت زنانه'}>تیشرت زنانه</Link>
+                <div className="Text-left2" >{loc} {loaction.pathname == "titel" && <>pro</>}</div>
+
             </div>
         </div>
     )
 }
 
 export default Breadcrumb;
+

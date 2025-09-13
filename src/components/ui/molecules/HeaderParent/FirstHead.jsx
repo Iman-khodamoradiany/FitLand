@@ -31,21 +31,25 @@ function FirstHead() {
 
   return (
 
-    <div className="w-full flex flex-col md:flex-row  justify-between py-4 md:py-8 items-center gap-4 md:gap-0">
+    <div className="w-full flex flex-col md:flex-row  justify-between   items-center gap-4 md:gap-0">
       <div className="flex w-full md:w-[100%] gap-3 justify-between md:justify-start">
 
-        <div className="w-[100%] justify-center gap-1 font-semibold text-[#404040] items-center flex shadow-xl rounded-[10px] bg-white px-2 py-1">
+        <div className="w-[100%] justify-center gap-1 font-semibold text-[#404040] items-center flex  py-2 bg-white px-2 ">
 
 
           <div className="w-full flex flex-col md:flex-row  justify-between py-4 md:py-8   items-center gap-4 md:gap-0">
             <div className="flex w-full md:w-[20%] gap-3 justify-between md:justify-start">
 
               <Link to={"/ProductBuy"}
-          
-
+                className=" flex justify-start items-start translate-y-[-1%]  flex-col  "
               >
+
+                <div className=" flex justify-center items-center pt-1 text-[0.7vw]  bg-[#032340] text-[white]  w-[16px] h-[16px] rounded-full translate-y-[80%]">
+
+                  {cartItems.length}
+                </div>
                 <Icon Icons={"fitland"} />
-                {cartItems.length}
+
               </Link>
               <Link to={'Login'} className="w-[60%] justify-center gap-1 font-semibold text-[#404040] items-center flex shadow-xl rounded-[10px] bg-white px-2 py-1">
 

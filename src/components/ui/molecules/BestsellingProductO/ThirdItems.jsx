@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom"
 import Button from "../../atoms/Button/Button"
 import Icon from "../../atoms/Icon/Icon"
 import P from "../../atoms/Text/P"
@@ -17,7 +18,7 @@ function ThirdItems() {
                     </P>
                 </div>
                 <div className="w-[100%]  p-3 gap-2  flex justify-center items-center  text-[#FFFFFF] rounded-[10px]  bg-[#FA541C]">
-                    <Button
+                    <Link to={"/productpage"}
 
                         className=" flex justify-center items-center   text-[#FFFFFF] rounded-[10px]  bg-[#FA541C]"
                     >
@@ -25,7 +26,7 @@ function ThirdItems() {
                             مشاهده همه محصولات
                         </P>
 
-                    </Button>
+                    </Link >
                     <Icon Icons={"flash1"} />
                 </div>
             </div>

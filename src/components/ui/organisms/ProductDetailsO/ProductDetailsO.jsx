@@ -8,6 +8,7 @@ import SmilarProducts from "../../molecules/ProductDetailsM/SmilarProducts";
 import { Send } from "lucide-react";
 import { SendIdea } from "../../molecules/ProductDetailsM/SendIdea";
 import { ShowIdea } from "../../molecules/ProductDetailsM/ShowIdea";
+import OptionMolecules from "../../molecules/OptionMolecules/OptionMolecules";
 function ProductDetailsO({ Data }) {
 
     console.log(Data);
@@ -82,6 +83,10 @@ function ProductDetailsO({ Data }) {
                 </div>
 
 
+
+            </div>
+            <div className="w-[100%] bg-[#F4FAFF]  p-4  flex justify-center items-center  ">
+                <OptionMolecules />
             </div>
         </>
     )
