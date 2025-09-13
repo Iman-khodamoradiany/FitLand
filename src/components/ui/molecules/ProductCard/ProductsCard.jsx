@@ -10,6 +10,7 @@ function ProductsCard({ id, item, ...props }) {
     console.log(item.Offer);
 
 
+
     return (
         <>
 
