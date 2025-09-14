@@ -12,17 +12,17 @@ function Confirm_Code({ setStep, Data, setDate }) {
     const [AllUser, setAllUser] = useState();
 
     useEffect(() => {
+        console.log(Data)
         const GetAllUser = async () => {
             const response = await UserApi.get('/LoginUser');
             setAllUser(response.data)
             console.log(response)
         }
         GetAllUser();
-    }, [])
+    }, [Data])
 
     const handleSubmit = () => {
-        if (!AllUser) return;
-        const CheckUser = AllUser.find(item => item.email == Data.email || item.phoneNumber == Data.phoneNumber)
+        const CheckUser = AllUser.find(item => Data.email ? item.email == Data.email : item.phoneNumber == Data.phoneNumber)
         if (CheckUser) {
             if (CheckUser.email == Data.email || CheckUser.phoneNumber == Data.phoneNumber && CheckUser.loginCode == Data.loginCode) {
                 Auth.login(CheckUser)

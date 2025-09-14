@@ -1,7 +1,6 @@
 import { createContext, useContext, useEffect, useState } from "react"
 import { useNavigate } from "react-router-dom";
 import UserApi from "../services/Login";
-import { useDispatch } from "react-redux";
 
 
 export const AuthContext = createContext();
@@ -22,7 +21,6 @@ const AuthProvider = ({ children }) => {
     const login = async (UserData) => {
         setUser(UserData)
         setToken(UserData.token);
-        console.log(UserData)
         localStorage.setItem("site", JSON.stringify({
             token: UserData.token,
             role: UserData.role

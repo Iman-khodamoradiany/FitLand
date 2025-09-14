@@ -14,6 +14,7 @@ import LoginPage from './components/ui/pages/LoginPage/LoginPage'
 import AuthProvider from './context/AuthProvider'
 import { fetchUser } from './core/features/UserLogin'
 import PrivateRoute from './core/PrivateRoute/PrivateRoute'
+import AdminPage from './components/ui/pages/AdminPage/AdminPage'
 
 
 function App() {
@@ -29,7 +30,7 @@ function App() {
   return (
     <AuthProvider>
       <Layout>
-        <Routes>  
+        <Routes>
           <Route element={<PrivateRoute />}>
             <Route path="/" element={<HomePage />} />
             <Route path="/productpage" element={<ProductsPage />} />
@@ -37,7 +38,7 @@ function App() {
           </Route>
 
           <Route element={<PrivateRoute role="admin" />}>
-            <Route path="/admin" element={<h1>Admin Page</h1>} />
+            <Route path="/admin" element={<AdminPage />} />
           </Route>
 
           <Route path="/Login" element={<LoginPage />} />
