@@ -11,6 +11,8 @@ import AuthProvider from './context/AuthProvider'
 import { fetchUser } from './core/features/UserLogin'
 import PrivateRoute from './core/PrivateRoute/PrivateRoute'
 import AdminPage from './components/ui/pages/AdminPage/AdminPage'
+import { ToastContainer } from "react-toastify";
+import "react-toastify/dist/ReactToastify.css";
 
 
 
