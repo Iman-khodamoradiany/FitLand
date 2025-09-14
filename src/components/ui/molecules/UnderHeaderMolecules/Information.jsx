@@ -19,11 +19,11 @@ function Information() {
                 className="w-[90%]  flex justify-end flex-col gap-4 items-end" >
 
                 <div
-                    className="w-[50%] text-[1.3vw] pt-2 flex justify-end items-end text-[#606060] ">
+                    className="w-[50%] text-[1.3vw] pt-2 flex justify-end items-end text-[#606060] dark:text-[#A5A5A5] ">
                     <P> !راحت و مطمئن خرید کنید  </ P>
                 </div>
 
-                <div className="w-[80%]  text-[2.4vw]  flex justify-end items-end text-[#032340] ">
+                <div className="w-[80%]  text-[2.4vw]  flex justify-end items-end text-[#032340] dark:text-[#3fa9f5] ">
                     <P>همراه تو در مسیر سلامتی</P>
                 </div>
 
@@ -31,16 +31,16 @@ function Information() {
                     <P>سهم بزرگ خودتان را امروز بگیرید  </P>
                 </div>
 
-                <div dir="rtl" className="w-[100%]  text-[1.1vw] flex justify-end items-end text-[#606060]">
+                <div dir="rtl" className="w-[100%]  text-[1.1vw] flex justify-end items-end text-[#606060] dark:text-[#A5A5A5]">
                     <P>بزرگترین حراج فصل فیت لند همین حالا شرع کن و محصولات با یه تخفیف شگفت انگیز بخر!</P>
                 </div>
                 <div className="w-[50%] rounded-sm  flex justify-end items-end   pt-4  ">
                     <Navbar
-                        list={list} 
+                        list={list}
                         type={true}
-                        className=" rounded-[10px] flex justify-center items-center gap-2 p-4  w-[100%] text-[#FFFFFF] bg-[#032340]">
+                        className=" rounded-[10px] flex justify-center items-center gap-2 p-4  w-[100%] text-[#FFFFFF] bg-[#032340] dark:bg-[#3fa9f5]">
 
-                    <Icon Icons={"flash1"} />
+                        <Icon Icons={"flash1"} />
                     </Navbar>
                 </div>
             </div>

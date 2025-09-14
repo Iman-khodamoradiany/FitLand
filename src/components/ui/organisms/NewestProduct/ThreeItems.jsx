@@ -16,21 +16,21 @@ function ThreeItems() {
     
     return (
         <>
-            <div className="w-[100%] flex flex-col gap-4  bg-white">
-                <div className="w-[100%] text-[#032340] text-[1.8vw] flex justify-end">
+            <div className="w-[100%] flex flex-col gap-4  bg-white dark:rounded-lg dark:bg-[#3D3D3D]">
+                <div className="w-[100%] text-[#032340] dark:text-[#3fa9f5] text-[1.8vw] flex justify-end">
                     <P>جدید ترین محصولات</P>
                 </div>
 
-                <div dir="rtl" className="text-[#606060] py-4 text-[1.2vw] flex justify-end items-end">
+                <div dir="rtl" className="text-[#606060] dark:text-[#E0E0E0] py-4 text-[1.2vw] flex justify-end items-end">
                     <P>جدید ترین محصولات با ارسال رایگان تهیه
                         کنید و در سریع ترین زمان درب منزل تحویل بگیرید
                     </P>
                 </div>
-                <div className="w-[100%]  p-3 gap-2  flex justify-center items-center  text-[#FFFFFF] rounded-[10px]  bg-[#FA541C]">
+                <div className="w-[100%]  p-4 gap-2  flex justify-center  dark:bg-[#3fa9f5]  items-center  text-[#FFFFFF] rounded-[10px]  bg-[#FA541C]">
                     <Link
                        to={"/productpage"}
                         
-                        className=" flex justify-center items-center   text-[#FFFFFF] rounded-[10px]  bg-[#FA541C]"
+                        className=" flex justify-center items-center dark:bg-[#3fa9f5]   text-[#FFFFFF] rounded-[10px]  bg-[#FA541C]"
                     >
                         <P>
                             مشاهده همه محصولات

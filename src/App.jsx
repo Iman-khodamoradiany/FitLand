@@ -5,7 +5,7 @@ import HomePage from './components/ui/pages/HomePage/Homepage'
 import { Route, Routes } from 'react-router-dom'
 import Layout from './components/Layout/Latyout'
 import ProductDetailsPage from './components/ui/pages/ProductDetails/ProductDetailsPage'
-import { useDispatch } from 'react-redux'
+
 
 import { useDispatch, useSelector } from 'react-redux'
 import { fetchProducts } from './core/features/FilterProducts'
@@ -32,17 +32,16 @@ function App() {
 
     <AuthProvider>
       <Layout>
-        <Routes>  
+        <Routes>
           <Route element={<PrivateRoute />}>
             <Route path="/" element={<HomePage />} />
             <Route path="/productpage" element={<ProductsPage />} />
             <Route path="/ProductDetails/:id" element={<ProductDetailsPage />} />
+            <Route path='ProductBuy' element={<ProductBuyPage />} />
           </Route>
-
           <Route element={<PrivateRoute role="admin" />}>
             <Route path="/admin" element={<h1>Admin Page</h1>} />
           </Route>
-
           <Route path="/Login" element={<LoginPage />} />
         </Routes>
       </Layout>

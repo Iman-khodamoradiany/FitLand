@@ -10,7 +10,7 @@ export function CardSmilar({ item, ...props }) {
 
     return (
         <>
-            <Link {...props} to={`/ProductDetails/${item.id}`} className="flex rounded-2xl h-[480px] justify-end  items-end flex-col   bg-[#FFFFFF] overflow-hidden" >
+            <Link {...props} to={`/ProductDetails/${item.id}`} className="flex rounded-2xl h-[480px] justify-end  items-end flex-col dark:bg-[#2f2f2f] dark:text-[#a5a5a5]   bg-[#FFFFFF] overflow-hidden" >
                 <div className={`w-full flex  h-3/4 bg-no-repeat bg-cover scale-[1] bg-transparent`}
                     style={{ backgroundImage: `url(${item.img[0]})` }}>
                     <div className="w-[100%]  flex m-2 h-[40px] ">

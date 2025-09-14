@@ -1,21 +1,16 @@
+/**
+ * The `ProductBuyPercent` function in JavaScript React renders a component for buying a product with a
+ * discount code input and a toast notification for successful submission.
+ */
 
 import Button from '../../atoms/Button/Button'
 import Icon from '../../atoms/Icon/Icon'
 import Input from '../../atoms/Input/Input'
 import P from '../../atoms/Text/P'
-import { useSelector } from 'react-redux';
-import { selectCartItems, selectTotalPrice } from '../../../../core/features/Selector/';
 import { ToastContainer, toast } from "react-toastify"
-
+import CalculatorItem from '../ProductDetailsM/CalculatorItem';
 
 function ProductBuyPercent() {
-
-
-    const cart = useSelector(selectCartItems);
-    const totalPrice = useSelector(selectTotalPrice);
-    const shippingCost = 50000;
-    const profitPercent = 0.5; 
-    const profit = Math.round(totalPrice * profitPercent);
 
     function notify() {
 
@@ -43,7 +38,6 @@ function ProductBuyPercent() {
                 </svg>
             ),
 
-
         })
     }
 
@@ -62,12 +56,12 @@ function ProductBuyPercent() {
                 <Icon Icons={"range"} />
                 <div className='flex flex-col justify-center items-center'>
                     <Icon Icons={"sabad"} />
-                    <P className="text-[0.9vw] text-[#194165]">سبد خرید</P>
+                    <P className="text-[0.9vw] dark:text-[#ff6b2c] text-[#194165]">سبد خرید</P>
                 </div>
             </div>
 
-            <div className='flex flex-col rounded-[8px] border border-[#D9D9D9]'>
-                <div dir='rtl' className="text-[#404040] gap-2 flex flex-col text-[1.2vw] w-full p-6">
+            <div className='flex flex-col rounded-[8px] border border-[#D9D9D9] dark:border-none dark:bg-[#2f2f2f]'>
+                <div dir='rtl' className="text-[#404040] dark:text-[#a5a5a5] gap-2 flex flex-col text-[1.2vw] w-full p-6">
                     <P>کد تخفیف</P>
                     <div className='flex gap-3 pt-1.5'>
                         <div className='w-[75%] border-2 rounded-[8px] border-[#D9D9D9]'>
@@ -75,7 +69,7 @@ function ProductBuyPercent() {
                         </div>
                         <Button
                             onClick={notify}
-                            className="w-[30%] flex gap-2 justify-center items-center border-[#194165] text-[#194165] border-2 rounded-xl">
+                            className="w-[30%] dark:text-[#ff6b2c] flex gap-2 justify-center items-center dark:border-none dark:bg-[#3d3d3d] border-[#194165] text-[#194165] border-2 rounded-xl">
                             <Icon Icons={"cec"} />
                             <P>ثبت</P>
 
@@ -83,62 +77,13 @@ function ProductBuyPercent() {
 
                         <ToastContainer />
                     </div>
-                    <div className='w-[100%] h-[0.5px] mx-auto' />
+                    <div className='w-[100%]  h-[0.5px] mx-auto' />
                 </div>
 
-                <div className="justify-between gap-2 flex flex-col text-[1.2vw] w-full p-4 border-t-2 border-[#D9D9D9]">
-                    <div className='w-full flex gap-5 flex-col'>
-
-                        <div className='w-full text-[1.1vw] flex justify-between items-center'>
-                            <P className="text-[#404040]">
-
-                                {totalPrice}
-                            </P>
-                            قیمت کالا ها
-                        </div>
-                        <div className=' w-full text-[1.1vw] flex text-[#FA541C] justify-between items-center '>
-                            <P >تومان
-
-                                {profit}
-                            </P>
-                            <P >
-                                سود شما از خرید
-                            </P>
-
-                        </div>
-                        <div className=' border-b-2 border-[#CBCBCB] pb-3 w-full text-[1.1vw] flex  justify-between items-center '>
-                            <P className="text-[#404040]">تومان
-
-                                ۵۰.۰۰۰
-                            </P>
-                            <P className="text-[#404040]">
-                                هزینه ارسال
-                            </P>
-
-                        </div>
-                        <div className='  w-full text-[1.2vw] flex  justify-between items-center '>
-                            <P className="text-[#404040]">تومان
-                                {totalPrice + shippingCost}
-
-                            </P>
-                            <P className="text-[#404040]">
-                                مبلغ قابل پرداخت
-                            </P>
-
-                        </div>
-                        <div className=" bg-[#FA541C]  rounded-[8px] w-full py-2 flex justify-center items-center">
-                            <Button
-
-                                className="flex p-1 text-[white] text-[1.3vw] justify-center items-center gap-2"
-                            >
-                                تکمیل فرایند خرید
-                                <Icon Icons={"go"} />
-                            </Button>
-                        </div>
-                        <P className="text-[#404040] text-[1.1vw]">
-
-                        </P>
-                    </div>
+                
+                <div className="justify-between gap-2 flex flex-col text-[1.2vw] w-full p-4 border-t-2 dark:border-[#266398] border-[#D9D9D9]">
+                    
+                    <CalculatorItem />
                 </div>
             </div>
         </div>

@@ -11,11 +11,11 @@ export function ShowIdea() {
         <div
           key={item.id}
           dir="rtl"
-          className="border-2 text-[1.1vw] rounded-[8px] py-2 p-3 flex flex-col w-full"
+          className="border-2 dark:bg-[#2f2f2f] dark:text-[#e0e0e0] dark:border-none text-[1.1vw] rounded-[8px] py-2 p-3 flex flex-col w-full"
         >
           <div className="flex justify-between items-center">
             <div className="flex justify-center gap-3 items-center">
-              <Img className="w-[50px] h-[50px] object-cover rounded-full" src={item.img} alt={item.user} />
+              <Img className="w-[50px] h-[50px] object-cover   rounded-full" src={item.img} alt={item.user} />
               <span>{item.user}</span>
             </div>
             <div dir="ltr" className="text-[#FF991F]">

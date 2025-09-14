@@ -20,7 +20,17 @@ export function ChildTwo({ items = [], Show = 2 }) {
                         prevEl: prevClass.current,
                         nextEl: nextClass.current,
                     }}
-
+                    breakpoints={{
+                        0: {
+                            slidesPerView: 1,
+                        },
+                        640: {
+                            slidesPerView: 2,
+                        },
+                        1024: {
+                            slidesPerView: Show,
+                        },
+                    }}
                     className="flex  w-[85%]    py-10"
                 >
                     {items.map((item, index) => (
@@ -30,7 +40,7 @@ export function ChildTwo({ items = [], Show = 2 }) {
                     ))}
                 </Swiper>
 
-                <div className="w-[90%] left-1/2 absolute flex justify-between top-1/2 -translate-x-1/2 translate-y-1/2 z-30">
+                <div className="w-[90%]  left-1/2 absolute flex justify-between top-1/2 -translate-x-1/2 translate-y-1/2 z-30">
                     <Button ref={prevClass}>
                         <Icon Icons={"SmallLeftArrow"} />
                     </Button>

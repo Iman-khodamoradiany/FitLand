@@ -6,9 +6,6 @@ import PersianNumber from "../../atoms/PersianNumber/PersianNumber"
 import Icon from "../../atoms/Icon/Icon"
 
 function ProductsCard({ id, item, ...props }) {
-    console.log(item);
-    console.log(item.Offer);
-
 
 
     return (
@@ -18,7 +15,7 @@ function ProductsCard({ id, item, ...props }) {
             {id == 1 ? (
 
                 < Link {...props} to={`/ProductDetails/${item.id}`
-                } className="flex rounded-2xl h-[480px] justify-end  items-end flex-col border-2 border-[#EDEDED]  bg-[#FFFFFF] overflow-hidden" >
+                } className="flex rounded-2xl h-[480px] justify-end  items-end flex-col border-2 border-[#EDEDED] dark:border-[#5c5b5b] dark:bg-[#2a2a2a] dark:text-[#a5a5a5]   bg-[#FFFFFF] overflow-hidden" >
                     <div className={`w-full flex  h-3/4 bg-no-repeat bg-cover scale-[1] bg-transparent`}
                         style={{ backgroundImage: `url(${item.img[0]})` }}>
                         <div dir="ltr" className="w-[100%]  flex m-2 h-[40px] ">
@@ -34,8 +31,6 @@ function ProductsCard({ id, item, ...props }) {
                             ) : ""}
 
                         </div>
-
-
                     </div>
                     <div dir="rtl" className="w-full h-1/2 flex justify-start items-start flex-col gap-3 p-3 ">
                         <div className="flex text-[1.4vw] justify-between item-center w-full">
@@ -46,11 +41,9 @@ function ProductsCard({ id, item, ...props }) {
                         </div>
                         {item.sizestring && (
 
-
-
                             <div className="flex ">
 
-                                <P className={"w-[100%] text-[#404040]"}>{` از سایز ${item.sizestring[0]} تا ${item.sizestring[item.sizestring.length - 1]}`}</P>
+                                <P className={"w-[100%] dark:text-[#a5a5a5] text-[#404040]"}>{` از سایز ${item.sizestring[0]} تا ${item.sizestring[item.sizestring.length - 1]}`}</P>
 
 
                             </div>

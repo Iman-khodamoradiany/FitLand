@@ -23,17 +23,17 @@ function Pagination({ data = [], setCurrentItems = () => { }, ShowItem = 2 }) {
         <div>
 
             <ReactPaginate
-                className="flex justify-center items-center h-[35px] rounded-md gap-5 BO text-[1.3vw]"
+                className="flex justify-center items-center h-[35px] dark:text-[#0b6393] rounded-md gap-5 BO text-[1.3vw]"
                 breakLabel="..."
-                nextLabel={<Button className={'scale-[1.5] w-[20px] flex justify-center items-center bg-[#EDEDED] rounded-lg p-1'}><Icon Icons={'leftArrow'} /></Button>}
+                nextLabel={<Button className={'scale-[1.5] w-[20px] flex justify-center items-center bg-[#EDEDED]  dark:bg-[#7d7b7b] rounded-lg p-1'}><Icon Icons={'leftArrow'} /></Button>}
                 onPageChange={handlePageClick}
                 pageRangeDisplayed={4}
                 pageCount={pageCount}
-                previousLabel={<Button className={'scale-[1.5] w-[20px] flex justify-center items-center bg-[#EDEDED] rounded-lg p-1'}><Icon Icons={'rightArrow'} /></Button>}
+                previousLabel={<Button className={'scale-[1.5] w-[20px] flex justify-center items-center bg-[#EDEDED]  dark:bg-[#7d7b7b] rounded-lg p-1'}><Icon Icons={'rightArrow'} /></Button>}
                 renderOnZeroPageCount={null}
                 containerClassName="flex gap-2 mt-4"
                 pageClassName="px-3 py-1 "
-                activeClassName="bg-[black] text-white"
+                activeClassName="bg-[#3d3d3d] text-white"
             />
         </div>
     );
