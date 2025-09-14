@@ -4,6 +4,7 @@ import P from "../../atoms/Text/P"
 
 import Icon from "../../atoms/Icon/Icon"
 import Button from "../../atoms/Button/Button"
+import { Link } from "react-router-dom"
 function Bike() {
     return (
         <>
@@ -16,12 +17,12 @@ function Bike() {
 
 
                     <div className="w-[65%] rounded-sm  pt-4 flex justify-start items-start  ">
-                        <Button
-
+                        <Link
+                            to={"/productpage"}
                             className=" rounded-[10px]  text-[1.4vw]  hidden sm:flex justify-center items-center gap-2 p-3  w-[80%] text-[#FFFFFF] bg-[#032340]">
                             <Icon Icons={"flash1"} />
                             <P>مشاهده  محصولات </P>
-                        </Button>
+                        </Link>
                     </div>
 
                 </div>

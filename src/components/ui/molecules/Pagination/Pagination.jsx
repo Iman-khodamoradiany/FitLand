@@ -20,7 +20,7 @@ function Pagination({ data = [], setCurrentItems = () => { }, ShowItem = 2 }) {
         setItemOffset(newOffset);
     };
     return (
-        <div>
+        <div className="my-10">
 
             <ReactPaginate
                 className="flex justify-center items-center h-[35px] rounded-md gap-5 BO text-[1.3vw]"

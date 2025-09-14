@@ -7,6 +7,9 @@ import SoonComponentsO from "../../organisms/BikeO/SoonComponenetsO"
 import NewwestProductO from "../../organisms/NewestProduct/NewwestProductO"
 import PinkImageo from "../../organisms/PinkImage/PinkImageO"
 import UnderHeader from "../../organisms/UnderHeader/UnderHeader"
+import VarzeshSlider from "../../molecules/DiscountSlider/VarzeshSlider"
+import { BestOfferSlider } from "../../molecules/DiscountSlider/BestOfferSlider"
+import { TwoItemSlider } from "../../molecules/DiscountSlider/TwoItemSlider/TwoItemSlider"
 
 function HomePage() {
     const data = useSelector(state => state.Products.Products)
@@ -32,12 +35,12 @@ function HomePage() {
             </div>
 
             <div className="w-[100%] mx-auto py-11">
-                <DiscountSliderM Data={filterProduct.slice(1, 6)}/>
+                <DiscountSliderM Data={filterProduct.slice(1, 6)}  id={1}/>
             </div>
 
             <div className="w-[100%] mx-auto py-11">
-                <DiscountSliderM Data={filterProduct.slice(6, 12)}/>
-
+                
+                <VarzeshSlider Data={filterProduct.slice(6, 12)} id={1} />
             </div>
 
             <div className="w-[100%] mx-auto py-12">
@@ -45,7 +48,7 @@ function HomePage() {
             </div>
 
             <div className="w-[100%] mx-auto py-11">
-                {/* <DiscountSliderOrganisms /> */}
+                <BestOfferSlider Data={filterProduct.slice(12, 18)} id={1} />
 
             </div>
 
@@ -57,8 +60,8 @@ function HomePage() {
                 <SoonComponentsO />
             </div>
 
-            <div className="w-[100%] mx-auto py-11">
-                {/* <DiscountSliderOrganisms /> */}
+            <div className="w-[100%]  mx-auto py-11">
+                <TwoItemSlider Data={filterProduct.slice(18, 22)} id={1} />
 
             </div>
 

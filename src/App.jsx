@@ -1,13 +1,9 @@
 import ProductsPage from './components/ui/pages/ProductsPage/ProductsPage'
-import SetApiToLocal from './services/LocalProductsList'
 import { useEffect } from 'react'
-
 import HomePage from './components/ui/pages/HomePage/Homepage'
 import { Route, Routes } from 'react-router-dom'
 import Layout from './components/Layout/Latyout'
-
 import ProductDetailsPage from './components/ui/pages/ProductDetails/ProductDetailsPage'
-
 import { useDispatch, useSelector } from 'react-redux'
 import { fetchProducts } from './core/features/FilterProducts'
 import LoginPage from './components/ui/pages/LoginPage/LoginPage'
@@ -15,6 +11,7 @@ import AuthProvider from './context/AuthProvider'
 import { fetchUser } from './core/features/UserLogin'
 import PrivateRoute from './core/PrivateRoute/PrivateRoute'
 import AdminPage from './components/ui/pages/AdminPage/AdminPage'
+
 
 
 function App() {
@@ -28,6 +25,7 @@ function App() {
   console.log(state)
 
   return (
+
     <AuthProvider>
       <Layout>
         <Routes>
