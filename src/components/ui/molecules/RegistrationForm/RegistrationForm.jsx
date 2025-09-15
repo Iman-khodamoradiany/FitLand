@@ -7,9 +7,10 @@ import * as Yup from 'yup';
 import { useEffect, useState } from "react"
 import UserApi from "../../../../services/Login"
 import { useAthu } from "../../../../context/AuthProvider"
+import { CheckCheck } from "lucide-react"
 
 function RegistrationForm({ setDate, Data }) {
-    const navigate = useNavigate();
+    const [checked, setCheked] = useState(true);
     const [AllUser, setAllUser] = useState();
     const Auth = useAthu();
 
@@ -20,6 +21,11 @@ function RegistrationForm({ setDate, Data }) {
         }
         GetAllUser();
     }, [])
+
+    const HandelCheked = () => {
+        setCheked(!checked)
+    }
+
 
     const formik = useFormik({
         initialValues: {
@@ -48,11 +54,18 @@ function RegistrationForm({ setDate, Data }) {
                 role: "user",
                 token: `token-jwt${AllUser.length}`,
             };
-
             setDate(newUser);
             Auth.SignUp(newUser);
         }
     })
+    const CheckeFild = () => {
+        if (formik.values.UserName && formik.values.PhoneNumber && checked == false) {
+            return false
+        } else {
+            return true
+        }
+    }
+
     return (
         <form onSubmit={formik.handleSubmit} className="w-full flex justify-start items-start flex-col gap-4 ">
             <div className="flex justify-end items-end flex-col w-full gap-2">
@@ -83,12 +96,13 @@ function RegistrationForm({ setDate, Data }) {
             </div>
             <div className="flex justify-start items-center flex-col w-full">
                 <Button
-                    className={`w-full  bg-[#FA541C] py-3 rounded-xl text-[1.2vw] text-white`}
+                    disabled={CheckeFild()}
+                    className={`w-full ${CheckeFild() ? 'bg-[#c23f14]' : "bg-[#FA541C]"}  py-3 rounded-xl text-[1.2vw] text-white`}
                     type={'submit'}>تایید</Button>
             </div>
             <div className="flex justify-end items-center gap-2 w-full">
                 <P className={"text-[#404040]"}>.<Link className="text-[#2F5F8A]">قوانین و مقررات </Link>را خوانده و قبول دارم</P>
-                <Input type={"checkbox"} />
+                <Input type={"checkbox"} onChange={HandelCheked} />
             </div>
         </form>
     )

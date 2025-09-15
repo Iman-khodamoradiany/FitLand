@@ -26,7 +26,8 @@ function Layout({ children }) {
         <div>
           <Header />
           <main>{children}</main>
-          <Footer />
+          {location.pathname === '/admin' ?
+          null : <Footer /> }
         </div>
       )}
     </div>
