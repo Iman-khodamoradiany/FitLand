@@ -43,6 +43,7 @@ function EditUser({ setEdite }) {
         }),
         onSubmit: async (values) => {
             setLoding(true)
+            console.log("iman")
             try {
                 await UserApi.put(`/LoginUser/${infoUser.id}`, {
                     email: values.Email,
@@ -76,7 +77,6 @@ function EditUser({ setEdite }) {
                 onSubmit={formik.handleSubmit}
                 className="grid grid-cols-1 w-full justify-center py-8 px-8 rounded-xl gap-8 border"
             >
-
                 <div className="flex justify-between items-center gap-2">
                     <div className="flex w-1/2 h-[40px] justify-start items-start flex-col relative">
                         <Input
@@ -122,9 +122,7 @@ function EditUser({ setEdite }) {
                         </Button>
                     </div>
                 </div>
-                <button type="button" onClick={() => notify()}>test</button>
                 <ToastContainer position="bottom-right" autoClose={2000} />
-
             </form>
         </div>
     )
