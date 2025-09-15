@@ -20,7 +20,7 @@ function Filter() {
                     </motion.div>
                     <div>
 
-                    <P className="text-lg sm:text-xl md:text-[1.6vw]">سایز</P>
+                    <P className="text-lg dark:text-[#a5a5a5] sm:text-xl md:text-[1.6vw]">سایز</P>
                     </div>
 
                 </Button>

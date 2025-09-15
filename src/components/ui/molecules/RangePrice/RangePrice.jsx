@@ -50,7 +50,7 @@ function RangePrice({ min = 0, max = 500000, PriceValue1 }) {
                     <div
                         {...props}
                         role="slider"
-                        className="relative group"
+                        className="relative group "
                         style={{
                             ...props.style,
                             height: "25px",
@@ -62,7 +62,7 @@ function RangePrice({ min = 0, max = 500000, PriceValue1 }) {
                             alignItems: "center",
                         }}
                     >
-                        <span className="absolute -top-6 left-1/2 -translate-x-1/2 hidden group-focus:block text-xs font-bold text-[#032340]">
+                        <span className="absolute -top-6 left-1/2 -translate-x-1/2 hidden group-focus:block text-xs font-bold dark:text-[#ff6b2c] text-[#032340]">
                             {Math.floor(value[index])}
                         </span>
                         <div

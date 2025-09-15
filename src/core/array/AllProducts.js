@@ -11,6 +11,8 @@ const AllProducts =
             "Description": "دوچرخه کوهستانی مناسیب برای کوهستان",
             "Price": 11000000,
             "Colors": ["red", "blue", "green"],
+            "sizestring": ["M", "L", "XL", "XXL"],
+
             "img": ["https://i.postimg.cc/qMhBg9y5/1-1.webp",
                 "https://i.postimg.cc/cC6xRzj6/1-1.jpg",
                 "https://i.postimg.cc/3JbLVZP1/1-2.webp",
@@ -25,6 +27,8 @@ const AllProducts =
             "Description": "دوچره بچگانه",
             "Price": 5000000,
             "Colors": ["blud", "red", "black"],
+            "sizestring": ["M", "L", "XL", "XXL"],
+
             "img": ["https://i.postimg.cc/tC9VRzvD/2-1-1-11zon.jpg",
                 "https://i.postimg.cc/K8HKNhGs/2-2-2-11zon.jpg",
                 "https://i.postimg.cc/P5xpY5jw/2-3-3-11zon.jpg",
@@ -40,6 +44,8 @@ const AllProducts =
             "Description": "دوچرخه ای حرفه ای برای مسابقات",
             "Price": 1000,
             "Colors": ["black", "yellow", "gray"],
+            "sizestring": ["M", "L", "XL", "XXL"],
+
             "img": ["https://i.postimg.cc/ydqkMhSm/3-1-6-11zon.jpg",
                 "https://i.postimg.cc/MHqXTW5X/3-2-7-11zon.jpg",
                 "https://i.postimg.cc/V6jdmSj3/3-3-8-11zon.jpg",
@@ -56,6 +62,8 @@ const AllProducts =
             "Description": "دچرخه عادی مناسب برای دوچرخه سواری روزمره",
             "Price": 8000000,
             "Colors": ["pepule", "blue"],
+            "sizestring": ["M", "L", "XL", "XXL"],
+
             "img": ["https://i.postimg.cc/m2ZtWgh5/4-1-10-11zon.jpg",
                 "https://i.postimg.cc/m2ZtWgh5/4-1-10-11zon.jpg",
                 "https://i.postimg.cc/FsP1rXLs/4-2-11-11zon.jpg",
@@ -74,6 +82,8 @@ const AllProducts =
             "sizestring": ["S", "M", "L", "XL", "xxl", "xxxl"],
             "Price": 1200000,
             "Colors": ["wormy"],
+            "sizestring": ["M", "L", "XL", "XXL"],
+
             "img": ["https://i.postimg.cc/HkRxM0zq/5-1-15-11zon.jpg",
                 "https://i.postimg.cc/43c3QKFm/5-2-16-11zon.jpg",
                 "https://i.postimg.cc/9MjQ8Wv1/5-3-17-11zon.jpg",
@@ -91,6 +101,8 @@ const AllProducts =
             "Description": "کراپ زنانه مخصوص ورزش کردن",
             "Price": 1000,
             "Colors": ["white", "Black"],
+            "sizestring": ["M", "L", "XL", "XXL"],
+
             "img": ["https://i.postimg.cc/59g2gWpq/6-1-20-11zon.jpg",
                 "https://i.postimg.cc/MKGKr3Fk/6-2-21-11zon.jpg",
                 "https://i.postimg.cc/15Y5x0k8/6-3-22-11zon.jpg",
@@ -108,6 +120,8 @@ const AllProducts =
             "Description": "دمبل ورزشی خانگی",
             "Price": 500000,
             "Colors": ["Black"],
+            "sizestring": ["M", "L", "XL", "XXL"],
+
             "img": ["https://i.postimg.cc/GpvcsWHD/7-1-25-11zon.jpg",
                 "https://i.postimg.cc/d1Bw5GRt/7-2-26-11zon.jpg",
                 "https://i.postimg.cc/NMYQ8dHz/7-3-27-11zon.jpg",
@@ -123,6 +137,8 @@ const AllProducts =
             "Description": "مچ بندی اصلی برای محافظت از مچ دستان",
             "Price": 500000,
             "Colors": ["Black"],
+            "sizestring": ["M", "L", "XL", "XXL"],
+
             "img": ["https://i.postimg.cc/1X7PQPYk/8-1-29-11zon.jpg",
                 "https://i.postimg.cc/gcgGRqkg/8-2-30-11zon.jpg",
                 "https://i.postimg.cc/dtDw9khw/8-3-31-11zon.jpg",
@@ -139,6 +155,8 @@ const AllProducts =
             "Description": "هودی زنانه مخصوص زمستان",
             "Price": 980000,
             "Colors": ["wormy"],
+            "sizestring": ["M", "L", "XL", "XXL"],
+
             "img": ["https://i.postimg.cc/L43Rv4d9/9-1.jpg",
                 "https://i.postimg.cc/tgGbyB24/9-2-34-11zon.jpg",
                 "https://i.postimg.cc/TwRX5p88/9-3-35-11zon.jpg",
@@ -173,6 +191,8 @@ const AllProducts =
             "Description": "شیکر ورزشی ",
             "Price": 250000,
             "Colors": ["Red", "Yellow", "green", "Black"],
+            "sizestring": ["M", "L", "XL", "XXL"],
+
             "img": ["https://i.postimg.cc/SN0Bs4Lj/11-1-4-11zon.jpg",
                 "https://i.postimg.cc/tTwLFQLS/11-2-5-11zon.jpg",
                 "https://i.postimg.cc/284PLtTG/11-3-6-11zon.jpg",

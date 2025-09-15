@@ -10,7 +10,7 @@ import { useSelector } from "react-redux"
 
 function ProductDetailsFirstRigth({ Data }) {
     const data = useSelector(state => state.Products.Products)
-    
+
 
 
     const [getimage, setgetimage] = useState(0)
@@ -19,12 +19,12 @@ function ProductDetailsFirstRigth({ Data }) {
     const [open, setOpen] = useState(false)
 
     function HandleMore() {
-  if (nextSlice < Data.img.length - 1) {
-    setNext(Data.img.length - 1)   
-  } else {
-    setNext(4)                     
-  }
-}
+        if (nextSlice < Data.img.length - 1) {
+            setNext(Data.img.length - 1)
+        } else {
+            setNext(4)
+        }
+    }
 
 
     function Handleimg(img) {
@@ -35,7 +35,7 @@ function ProductDetailsFirstRigth({ Data }) {
         <>
             <div className="flex flex-col gap-3 w-full">
                 <div>
-                    {Data && <Img className="w-[100%] h-[55vh] " src={getimage ? getimage : Data.img} />}
+                    {Data && <Img className="w-[100%] h-[55vh] dark:rounded-xl  " src={getimage ? getimage : Data.img} />}
                 </div>
 
                 <div className=" flex   justify-between gap-2 items-end w-full">
@@ -52,13 +52,15 @@ function ProductDetailsFirstRigth({ Data }) {
                         >
 
                             {Data && (
+                                <>
+                                    {nextSlice < Data.img.length > 4 ? "yyy" :""}
+                                    < Button
+                                        onClick={HandleMore}
+                                    >
 
-                                <Button
-                                    onClick={HandleMore}
-                                >
-                             
                                         {nextSlice < Data.img.length - 1 ? "تصاویر بیشتر" : "تصاویر کمتر"}
-                                </Button>
+                                    </Button>
+                                </>
 
                             )}
 
@@ -68,7 +70,7 @@ function ProductDetailsFirstRigth({ Data }) {
 
 
                     {Data && (
-                        <div className=" w-full  flex items-end justify-between gap-1 
+                        <div className=" w-full  flex items-end dark:bg justify-around gap-1 
                           overflow-x-auto md:overflow-visible md:flex-nowrap 
                           scrollbar-hide">
 

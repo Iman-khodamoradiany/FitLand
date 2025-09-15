@@ -43,11 +43,11 @@ function FilterSize() {
                         animate={{ height: "auto", opacity: 1 }}
                         exit={{ opacity: 0, height: 0 }}
                         transition={{ duration: 0.5 }}
-                        className="grid grid-cols-3 gap-5 mt-3"
+                        className="grid dark:text-[#353535] dark:rounded-lg grid-cols-3  gap-5 mt-3"
                         dir="rtl">
                         {SizeList.map((item , index) => (
                             <Button onClick={() => HandelButton(index , item)}
-                             className={`bg-[#EDEDED] flex justify-center items-center ${Active === index ? 'bg-white border duration-500' : ''} rounded-md h-[25px] font-normal`}>{item}</Button>
+                             className={`bg-[#EDEDED] dark:bg-[#3d3d3d] dark:text-[#acaaaa] flex justify-center items-center ${Active === index ? 'bg-white border dark:border-[#2f2f2f] dark:bg-[#076da0] duration-500' : ''} rounded-md h-[25px] font-normal`}>{item}</Button>
                         ))}
                     </motion.div>
                 }

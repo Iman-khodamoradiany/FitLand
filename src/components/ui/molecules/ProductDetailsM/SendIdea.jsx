@@ -34,9 +34,9 @@ export function SendIdea() {
   };
 
   return (
-    <div className="flex flex-col w-full gap-6">
-      <div dir="rtl" className="flex flex-col gap-3 py-1 w-full">
-        <P className="text-[1.3vw]">نظرت رو برامون بنویس</P>
+    <div className="flex flex-col w-full  gap-6">
+      <div dir="rtl" className="flex flex-col gap-3 dark:bg-[#2f2f2f] dark:rounded-md   py-1 w-full">
+        <P className="text-[1.3vw] dark:text-[#a5a5a5]">نظرت رو برامون بنویس</P>
         <div className="w-full h-[1px] bg-[#D9D9D9]"></div>
         <P className="text-[#868686]">ایمیل شما نشان داده نمی‌شود.</P>
       </div>
@@ -56,7 +56,7 @@ export function SendIdea() {
             <label
 
               htmlFor="name"
-              className="absolute text-[#000306] right-2 top-2.5  px-1  text-base transition-all peer-placeholder-shown:top-5  peer-placeholder-shown:text-base peer-focus:top-[-8px] peer-focus:text-sm peer-focus:text-[#000306]:"
+              className="absolute text-[#000306] dark:text-[#3fa9f5] right-2 top-2.5  px-1  text-base transition-all peer-placeholder-shown:top-5  peer-placeholder-shown:text-base peer-focus:top-[-8px] peer-focus:text-sm peer-focus:text-[#000306]:"
             >
               نام
             </label>
@@ -74,7 +74,7 @@ export function SendIdea() {
             />
             <label
               htmlFor="email"
-              className="absolute text-[#000306] right-2 top-2.5  px-1  text-base transition-all peer-placeholder-shown:top-5  peer-placeholder-shown:text-base peer-focus:top-[-8px] peer-focus:text-sm peer-focus:text-[#000306]:"
+              className="absolute text-[#000306] dark:text-[#3fa9f5] right-2 top-2.5  px-1  text-base transition-all peer-placeholder-shown:top-5  peer-placeholder-shown:text-base peer-focus:top-[-8px] peer-focus:text-sm peer-focus:text-[#000306]:"
             >
               ایمیل
 
@@ -94,7 +94,7 @@ export function SendIdea() {
             <label
 
               htmlFor="idea"
-              className="absolute text-[#000306] right-2 top-2.5  px-1  text-base transition-all peer-placeholder-shown:top-5  peer-placeholder-shown:text-base peer-focus:top-[-8px] peer-focus:text-sm peer-focus:text-[#000306]:"
+              className="absolute text-[#000306] dark:text-[#3fa9f5] right-2 top-2.5  px-1  text-base transition-all peer-placeholder-shown:top-5  peer-placeholder-shown:text-base peer-focus:top-[-8px] peer-focus:text-sm peer-focus:text-[#000306]:"
             >
               نظر شما
             </label>
@@ -111,7 +111,7 @@ export function SendIdea() {
         <div className="w-[50%]">
           <Button
             onClick={handleSubmit}
-            className="w-full text-[#FA541C] border-2 p-2 rounded-[8px] border-[#FA541C]"
+            className="w-full dark:bg-[#2f2f2f] dark:border-none dark:p-3 text-[#FA541C] border-2 p-2 rounded-[8px] border-[#FA541C]"
           >
             ثبت نظر و امتیاز
           </Button>

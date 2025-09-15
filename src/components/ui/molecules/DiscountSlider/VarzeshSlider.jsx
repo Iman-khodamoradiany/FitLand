@@ -9,11 +9,11 @@ function VarzeshSlider({Data ,id }) {
     return (
         <>
             <div className=" w-[100%]    flex  flex-col">
-                <div className=" text-[2vw]  w-[100%] mx-auto  justify-center  translate-y-[-50%] items-center flex flex-col   ">
+                <div className=" text-[2vw]   dark:text-[#a5a5a5] w-[100%] mx-auto  justify-center  translate-y-[-50%] items-center flex flex-col   ">
                     <P >جدید ترین کفش های ورزشی  </P>
 
                 </div>
-                <div className=" flex  gap-2 w-[17%]  text-[#032340] text-[1.2vw] justify-end items-end ">
+                <div className=" flex  gap-2  dark:text-[#a5a5a5] w-[17%]  text-[#032340] text-[1.2vw] justify-end items-end ">
                     <P>مشاهده همه</P>
                     <Icon Icons={"moshahede"} />
                 </div>

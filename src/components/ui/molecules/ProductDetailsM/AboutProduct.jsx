@@ -10,25 +10,25 @@ import P from "../../atoms/Text/P"
 export function AboutProduct() {
     return (
         <>
-            <div className="w-[100%]   border-2 rounded-[8px] border-[#CBCBCB] flex flex-col ">
+            <div className="w-[100%]   border-2 rounded-[8px] dark:border-none dark:bg-[#2f2f2f] border-[#CBCBCB] dark:border-[#194165] dark:border-b flex flex-col ">
 
-                <div dir="rtl" className="w-full flex flex-col  shadow  p-3">
+                <div dir="rtl" className="w-full flex flex-col   shadow  p-3">
 
-                    <div className=" w-[100%] text-[#000000]  py-5 border-b-2 border-[#CBCBCB]   text-[1.3vw]  flex justify-start gap-[100px] px-9  ">
+                    <div className=" w-[100%] text-[#000000] dark:text-[#a5a5a5]  py-5 border-b-2 border-[#CBCBCB] dark:border-[#194165]  dark:border-b  text-[1.3vw]  flex justify-start gap-[100px] px-9  ">
                         <ol className=" list-disc  " >
                             <li >جنس</li>
                         </ol>
                         <P>چرم مصنوعی</P>
                     </div>
 
-                    <div className=" w-[100%] text-[#000000]  py-7 border-b-2 border-[#CBCBCB]   text-[1.3vw]  flex justify-start gap-[65px] px-9  ">
+                    <div className=" w-[100%] text-[#000000] dark:text-[#a5a5a5]   py-7 border-b-2 border-[#CBCBCB] dark:border-[#194165]  dark:border-b  text-[1.3vw]  flex justify-start gap-[65px] px-9  ">
                         <ol className=" list-disc " >
                             <li >جنس زیره</li>
                         </ol>
                         <P>ترموپلاستیک پلی اورتان (TPU) </P>
                     </div>
 
-                    <div className=" w-[100%] text-[#000000]  py-4 border-b-2 border-[#CBCBCB]   text-[1.3vw]  flex justify-start gap-[60px] px-7 ">
+                    <div className=" w-[100%] text-[#000000] dark:text-[#a5a5a5]   py-4 border-b-2 border-[#CBCBCB] dark:border-[#194165]  dark:border-b  text-[1.3vw]  flex justify-start gap-[60px] px-7 ">
                         <ol className=" list-disc  pr-2 " >
                             <li > ویژگی‌ ها زیره</li>
                         </ol>
@@ -42,7 +42,7 @@ export function AboutProduct() {
                         </ol>
                     </div>
 
-                    <div className=" w-[100%] text-[#000000]  py-7   text-[1.3vw]  flex justify-start gap-[15px] px-9  ">
+                    <div className=" w-[100%] text-[#000000] dark:text-[#a5a5a5]   py-7   text-[1.3vw]  flex justify-start gap-[15px] px-9  ">
                         <ol className=" list-disc " >
                             <li > ویژگی کفی کفش</li>
                         </ol>

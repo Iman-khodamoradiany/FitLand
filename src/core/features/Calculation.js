@@ -1,27 +1,5 @@
-// import { createSlice } from "@reduxjs/toolkit";
-
-// const Calculation = createSlice({
-//     name: "cart",
-//     initialState: {
-//         items: [
-//             { id: 1, name: 'Item A', price: 10, quantity: 2 },
-//             { id: 2, name: 'Item B', price: 20, quantity: 1 },
-//         ],
-//     },
-
-//     reducers: {
-//         additem: (state, action) => {
-//             state.items.push(action.payload);
-//         },
-//         updateQuantity: (state, action) => {
-//             const { id, quantity } = action.payload;
-//             const item = state.items.find((item) => item.id === id);
-//             if (item) item.quantity = quantity;
-//         }
-//     }
-// });
-// export const { addItem, updateQuantity } = Calculation .actions;
-// export default Calculation .reducer;
+/* This code snippet is defining a Redux slice using the `createSlice` function from the
+`@reduxjs/toolkit` package in JavaScript. */
 
 import { createSlice } from "@reduxjs/toolkit";
 
@@ -53,7 +31,7 @@ const cartSlice = createSlice({
         },
         updateQuantity: (state, action) => {
             const { id, quantity } = action.payload;
-            const item = state.cart.find(i => i.id === id);
+            const item = state.cart.find(item => item.id === id);
             if (item) item.quantity = quantity;
         },
 

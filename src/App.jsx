@@ -35,12 +35,11 @@ function App() {
             <Route path="/" element={<HomePage />} />
             <Route path="/productpage" element={<ProductsPage />} />
             <Route path="/ProductDetails/:id" element={<ProductDetailsPage />} />
+            <Route path='ProductBuy' element={<ProductBuyPage />} />
           </Route>
-
           <Route element={<PrivateRoute role="admin" />}>
             <Route path="/admin" element={<AdminPage />} />
           </Route>
-
           <Route path="/Login" element={<LoginPage />} />
         </Routes>
       </Layout>

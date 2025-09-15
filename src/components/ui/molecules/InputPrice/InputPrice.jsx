@@ -11,8 +11,8 @@ function InputPrice({title , PriceValue1}){
             <Input max={500000} value={title == 'بیشترین' ? maxPriceValue : minPriceValue} onChange={(e) => title == "بیشترین" ?
                 setMaxPriceValue(e.target.value):
                 setMinPriceValue(e.target.value)
-            }  type={'number'} className={'w-[200px]  rounded-xl h-full text-right bg-[#EDEDED] px-3 placeholder:text-[#868686] placeholder:text-[0.8vw] flex justify-center items-center outline-none'} placeholder={'وارد کنید'}/>
-            <P className={'text-[#000306]'}>{title}</P>
+            }  type={'number'} className={'w-[200px]  rounded-xl h-full text-right bg-[#EDEDED] px-3 placeholder:text-[#868686] dark:placeholder:text-[#868686]  placeholder:text-[0.8vw] flex justify-center items-center outline-none'} placeholder={'وارد کنید'}/>
+            <P className={'text-[#000306]  dark:text-[#98a1aa]'}>{title}</P>
         </div>
     )
 }

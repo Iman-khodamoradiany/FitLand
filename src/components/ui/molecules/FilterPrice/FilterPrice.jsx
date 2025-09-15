@@ -49,11 +49,11 @@ function FilterPrice() {
                         animate={{ opacity: 1, height: "auto" }}
                         exit={{ opacity: 0, height: 0 }}
                         transition={{ duration: 0.5 }}
-                        className={`w-full flex justify-start items-center flex-col gap-3 mt-5`}>
+                        className={`w-full flex justify-start items-center flex-col  gap-3 mt-5`}>
                         <InputPrice PriceValue1={{ maxPriceValue, setMaxPriceValue, minPriceValue, setMinPriceValue }} title="بیشترین" />
                         <InputPrice PriceValue1={{ maxPriceValue, setMaxPriceValue, minPriceValue, setMinPriceValue }} title="کمترین" />
                         <RangePrice PriceValue1={{ maxPriceValue, setMaxPriceValue, minPriceValue, setMinPriceValue }} />
-                        <div className="w-full flex justify-between items-center font-serif font-normal">
+                        <div className="w-full flex justify-between items-center font-serif  dark:text-[#98a1aa] font-normal">
                             <P>Min</P>
                             <P>Max</P>
                         </div>

@@ -30,7 +30,7 @@ function SortingBar() {
                 <P className={'mr-1'}>کالا</P>
                 <PersianNumber Number={LengthProducts} />
             </div>
-            <div className="flex justify-center items-center gap-8 text-[#404040]">
+            <div className="flex justify-center dark:text-[#a5a5a5]  items-center gap-8 text-[#404040]">
                 {Filters.map((item, index) => (
                     <Button onClick={(() => HandelButton(index))} className={`${active === index ? 'Active' : 'BTN'} text-[1vw]`}>{item}</Button>
                 ))}

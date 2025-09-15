@@ -1,3 +1,11 @@
+/**
+ * The `HomePage` function in this JavaScript React code fetches product data from the Redux store,
+ * filters and displays various components like sliders, product listings, and images on the home page.
+ * @returns The `HomePage` component is being returned. It includes various sections such as
+ * `UnderHeader`, `NewwestProductO`, `PinkImageo`, `DiscountSliderM`, `VarzeshSlider`, `BikeO`,
+ * `BestOfferSlider`, `BestsellingProductO`, `SoonComponentsO`, `TwoItemSlider`, and `OptionOrganisms`.
+ * Each section is rendered with specific data
+ */
 import { useSelector } from "react-redux"
 import DiscountSliderM from "../../molecules/DiscountSlider/DiscountSliderM"
 import OptionOrganisms from "../../organisms/AptionOrganisms/OptionOrganisms"
@@ -65,7 +73,7 @@ function HomePage() {
 
             </div>
 
-            <div className="w-[100%] mx-auto py-8">
+            <div className="w-[100%]  mx-auto py-8">
                 <OptionOrganisms />
             </div>
 

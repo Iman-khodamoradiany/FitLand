@@ -8,7 +8,7 @@ function DiscountSliderM({Data ,id} ) {
     return (
         <>
             <div className=" w-[100%] subtract   flex  flex-col">
-                <div className=" text-[2vw]  w-[100%] mx-auto  justify-center  translate-y-[-50%] items-center flex flex-col   ">
+                <div className=" text-[2vw] dark:text-[#a5a5a5]  w-[100%] mx-auto  justify-center  translate-y-[-50%] items-center flex flex-col    ">
                     <P >تخفیفات ویژه</P>
 
                 </div>

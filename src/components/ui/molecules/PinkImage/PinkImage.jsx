@@ -19,7 +19,7 @@ function PinkImage() {
                     <div className="w-[65%] rounded-sm  pt-4 flex justify-start items-start  ">
                         <Button
 
-                            className=" rounded-[10px]  text-[1.4vw]  hidden sm:flex justify-center items-center gap-2 p-3  w-[80%] text-[#FFFFFF] bg-[#032340]">
+                            className=" rounded-[10px]  dark:bg-[#3fa9f5]  text-[1.4vw]  hidden sm:flex justify-center items-center gap-2 p-3  w-[80%] text-[#FFFFFF] bg-[#032340]">
                             <Icon Icons={"flash1"} />
                             <P>مشاهده  محصولات </P>
                         </Button>

@@ -1,3 +1,4 @@
+/* This code is a React component named `Layout`. Here's a breakdown of what it does: */
 import { useEffect } from "react";
 import Footer from "../ui/organisms/Footer/Footer";
 import Header from "../ui/organisms/Header/Header";

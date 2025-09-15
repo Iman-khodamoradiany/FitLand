@@ -8,7 +8,7 @@ export function SliderTwoItemCard({ item, ...props }) {
     return (
         <>
 
-            <Link {...props} to={`/ProductDetails/${item.id}`} className="flex rounded-2xl h-[480px] justify-end  items-end flex-col border-2 border-[#EDEDED]  bg-[#FFFFFF] overflow-hidden" >
+            <Link {...props} to={`/ProductDetails/${item.id}`} className="flex rounded-2xl h-[480px] justify-end  dark:text-[#a5a5a5] dark:border-none items-end flex-col border-2 border-[#EDEDED] dark:bg-[#2f2f2f]  bg-[#FFFFFF] overflow-hidden" >
                 <div className={`w-full flex  h-3/4 bg-no-repeat bg-cover scale-[1] bg-transparent`}
                     style={{ backgroundImage: `url(${item.img[0]})` }}>
                 </div>
