@@ -1,0 +1,46 @@
+.range-slider__thumb,
+.range-slider__range {
+  background: #032340 !important;
+  position: relative;
+}
+
+.range-slider__thumb {
+  position: relative;
+}
+
+.range-slider__thumb::after {
+  width: 11px;
+
+  content: "";
+  position: absolute;
+  height: 11px;
+  background-color: #FFFFFF;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+}
+
+.range-slider__thumb::before {
+  content: 'fdf';
+  position: absolute;
+  top: -20px;
+  right: 3px;
+  display: none;
+}
+
+.range-slider__thumb:active::before {
+  display: block;
+}
+
+.title::before {
+  content: '';
+  position: absolute;
+  top: -20px;
+  right: 3px;
+  display: none;
+}
+
+.title:active::before {
+  display: block;
+}

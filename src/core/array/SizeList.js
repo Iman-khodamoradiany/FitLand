@@ -1,0 +1,1 @@
+export const SizeList = ['S' , 'M' , 'L' , 'XL' , 'XXl']

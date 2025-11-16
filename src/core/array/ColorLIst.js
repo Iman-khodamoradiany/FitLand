@@ -1,0 +1,1 @@
+export const ColorList = ["pink" , "orange" , "blue" , "red" , "yellow" , "green" , "darkblue"]

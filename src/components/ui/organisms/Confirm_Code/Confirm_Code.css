@@ -1,0 +1,3 @@
+.ParentPackeg > div:nth-child(2) > div{
+    gap: 10px;
+}
